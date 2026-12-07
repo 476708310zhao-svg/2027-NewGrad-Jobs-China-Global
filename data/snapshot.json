@@ -1,0 +1,22 @@
+{
+  "updated_date": "2026-12-07",
+  "mode": "demo",
+  "counts": {
+    "projects": 9,
+    "domestic": 6,
+    "overseas": 3,
+    "assessments": 5,
+    "agencies": 3
+  },
+  "project_ids": [
+    "demo-meituan",
+    "demo-jd",
+    "demo-xiaomi",
+    "demo-boc",
+    "demo-citics",
+    "demo-deloitte",
+    "demo-stripe",
+    "demo-gs",
+    "demo-databricks"
+  ]
+}
