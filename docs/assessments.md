@@ -1,15 +1,629 @@
 # 大厂笔试测评备考索引（27 届）
 
-> 更新日期：`2026-12-07` · 共收录 **5** 家企业测评台账 · [← 返回主页](../README.md)
-> 完整分题型练习指南与高频题型说明，请前往 [职引官网](https://zhiyin.example.com) 或微信搜索小程序 **`职引求职`**。
+> 更新日期：`2026-12-08` · 共收录 **619** 家企业测评台账 · [← 返回主页](../README.md)
+> 完整分题型练习指南与高频题型说明，请前往 [职引官网](https://www.zhiyincareer.com/) 或微信搜索小程序 **`职引AI`**。
 
-| 公司 | 行业 | 常见测评平台 | 笔试/测评形式 | 参考时长 | 参考难度 | 职引攻略页 |
+| 公司 | 行业 | 招聘批次 | 覆盖方向/模块 | 届别 | 核验状态 | 职引攻略页 |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| **美团** | 互联网 | 牛客 / 北森 | 技术岗：算法编程 + 选择；非技术岗：行测（言语/数推/资料）+ 性格 | 90–120 分钟 | 中高 | [查看攻略](https://zhiyin.example.com/company/meituan) |
-| **京东** | 互联网 | 赛码 / 北森 | 通用素质测评（图形/言语/资料）+ 岗位专业题 | 60–90 分钟 | 中等 | [查看攻略](https://zhiyin.example.com/company/jd) |
-| **中国银行** | 银行金融 | ATA / 智鼎 | EPI 行测 + 英语托业风格 + 综合知识（金融/经济/时政）+ 性格 | 150 分钟 | 中高 | [查看攻略](https://zhiyin.example.com/company/boc) |
-| **德勤中国** | 咨询/四大 | SHL / 智鼎 OT | 逻辑推理 + 数字推理 + 情景判断（SJT）+ 性格问卷 | 45–60 分钟 | 中等 | [查看攻略](https://zhiyin.example.com/company/deloitte) |
-| **Goldman Sachs** | 海外投行 | HireVue / HackerRank | HireVue 录屏行为面；技术岗含 HackerRank 编程测试 | 30–120 分钟 | 高 | [查看攻略](https://zhiyin.example.com/company/goldman-sachs) |
+| **字节跳动** | 互联网/人工智能 | Seed 2027届大模型人才校招 | 大模型、机器学习、视觉智能、语音智能等 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/bytedance) |
+| **360集团** | 互联网/平台服务 | 2027全球校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfa24) |
+| **58同城** | 互联网/平台服务 | 2027届转正实习生全球招募 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shkzq) |
+| **BOSS直聘** | 互联网/平台服务 | 2027届校园招聘 | 算法、开发、测试、数据分析、产品 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfgkj) |
+| **Lazada** | 互联网/平台服务 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf1ym) |
+| **SHEIN** | 互联网/平台服务 | 2027届秋季校园招聘 | 信息技术类（算法、Agent开发、Java、APP开发、产品、数据分析… | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/shein-us) |
+| **Shopee** | 互联网/平台服务 | 2027届全球校园招聘 | 研发、算法、产品、职能、AI技术人才专项 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfvot) |
+| **去哪儿** | 互联网/平台服务 | 2027届校园招聘 | 技术、产品、运营 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sehqm) |
+| **同程旅行** | 互联网/平台服务 | 2027秋季校园招聘 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sezd3) |
+| **哈啰** | 互联网/平台服务 | 2027届「英才2027」校园招聘 | 算法工程师-顺风车 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfd7l) |
+| **唯品会** | 互联网/平台服务 | 2027校园招聘（秋季公告） | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shiox) |
+| **小红书** | 互联网/平台服务 | 2027年校园招聘 | 技术研发等，岗位分类以官方校招入口为准 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/xiaohongshu) |
+| **得物** | 互联网/平台服务 | 2027届秋季校园招聘 | 技术、产品、运营、供应链、数据、用户研究、设计、职能、风控、商品研究 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgvvt) |
+| **微博** | 互联网/平台服务 | 新浪&微博2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shdki) |
+| **搜狐** | 互联网/平台服务 | 搜狐集团2027秋季校园招聘 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sirif) |
+| **满帮集团** | 互联网/平台服务 | 2027届校园招聘 | 全栈、数据、算法、安全、产品、运营、经营分析、职能及业务 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgnub) |
+| **知乎** | 互联网/平台服务 | 2027届校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgv9l) |
+| **贝壳找房** | 互联网/平台服务 | 2027届ADC应届校园招聘 | 研发、算法、产品、运营、职能、业务 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shubl) |
+| **货拉拉** | 互联网/平台服务 | 2027全球拓展管培生GMT秋招 | 全球拓展管培生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgnjb) |
+| **途虎养车** | 互联网/平台服务 | 2027届校园招聘 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shmbc) |
+| **美团** | 互联网/本地生活 | 2027届秋季校招 | 技术、产品、零售、销售、客服及支持类等 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/meituan) |
+| **京东** | 互联网/电商 | 2027届秋季校招 | 技术、产品、运营、物流等，按具体岗位区分 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/jd) |
+| **阿里巴巴** | 互联网/电商/云计算 | 2027届秋季校招 | 算法、研发、芯片、产品、运营等，按业务集团区分 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/alibaba) |
+| **腾讯** | 互联网/社交/游戏 | 2027全球校招；2026 IEG… | 技术、产品、设计、市场、职能等，按岗位区分 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/tencent) |
+| **商汤科技** | 人工智能 | 2027届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfzmk7) |
+| **科大讯飞** | 人工智能 | 2027届秋招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfyb0o) |
+| **MiniMax** | 人工智能/大模型 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfh00) |
+| **智谱AI** | 人工智能/大模型 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgtmk) |
+| **月之暗面** | 人工智能/大模型 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shkld) |
+| **深度求索（DeepSeek）** | 人工智能/大模型 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97si0ui) |
+| **阶跃星辰** | 人工智能/大模型 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfjgs) |
+| **云深处科技** | 人工智能/机器人 | 2027届全球校园招聘 | 技术研发、算法与人工智能、硬件与电子 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97si8hf) |
+| **优必选** | 人工智能/机器人 | 2027届校园招聘 | 软件开发、算法与人工智能、硬件与电子、工艺与制造、数据、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgvle) |
+| **宇树科技** | 人工智能/机器人 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siksc) |
+| **智元机器人** | 人工智能/机器人 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgyuw) |
+| **SAP** | 企业软件 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfxco3) |
+| **甲骨文** | 企业软件/云计算 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfytgq) |
+| **东软集团** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 技术研发、算法与人工智能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97selxu) |
+| **中科曙光** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 软件开发、算法与人工智能、硬件与电子、芯片与半导体、产品 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf0pv) |
+| **中软国际** | 企业软件/云计算/信息安全 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97simu1) |
+| **同花顺** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shvuf) |
+| **启明星辰** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 软件测试、销售 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf2ok) |
+| **奇安信** | 企业软件/云计算/信息安全 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sipke) |
+| **安恒信息** | 企业软件/云计算/信息安全 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfttq) |
+| **恒生电子** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shipv) |
+| **新华三** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 技术（AI、软件、测试、硬件）、营销、技术服务、供应链及专业职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh3vm) |
+| **泛微网络** | 企业软件/云计算/信息安全 | 2027届校园招聘提前批 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgm5e) |
+| **浪潮信息** | 企业软件/云计算/信息安全 | 2027届集团校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgkjo) |
+| **深信服** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 研发（X-STAR、AI潜力方向）、市场（客户经理、售前产品经理） | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh3ul) |
+| **用友网络** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 研发（全栈、测试及研发效能）、算法（机器学习、NLP、大模型）、B端产品 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seb5a) |
+| **绿盟科技** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfpql) |
+| **致远互联** | 企业软件/云计算/信息安全 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sguxt) |
+| **软通动力** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shg52) |
+| **金山云** | 企业软件/云计算/信息安全 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgpwd) |
+| **金蝶** | 企业软件/云计算/信息安全 | 2027届校园招聘 | 产品经理、实施顾问、Agent开发、AI算法、AI产品与设计、客户经营… | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sibmq) |
+| **IBM** | 企业软件/咨询 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gg0nbv) |
+| **信永中和会计师事务所** | 会计/审计/咨询 | 2027届校园招聘 | 软件开发 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flshza) |
+| **凯度** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltqah) |
+| **凯捷** | 会计/审计/咨询 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluvow) |
+| **埃森哲** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flr8fq) |
+| **天健会计师事务所** | 会计/审计/咨询 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsssl) |
+| **天职国际会计师事务所** | 会计/审计/咨询 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flredx) |
+| **奥纬咨询** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flut6d) |
+| **安永** | 会计/审计/咨询 | 2026–2027秋季应届毕业生校… | 审计 / 税务 / 咨询 / 风险顾问 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrlrz) |
+| **容诚会计师事务所** | 会计/审计/咨询 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsrl1) |
+| **尼尔森IQ** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrreq) |
+| **德勤** | 会计/审计/咨询 | 2027届校园招聘 | 审计 / 税务 / 咨询 / 风险顾问 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flufix) |
+| **怡安** | 会计/审计/咨询 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrr3p) |
+| **普华永道** | 会计/审计/咨询 | 毕业生计划（含2027届） | 审计 / 税务 / 咨询 / 风险顾问 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluuru) |
+| **毕马威** | 会计/审计/咨询 | 2027届校园招聘 | 审计 / 税务 / 咨询 / 风险顾问 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluxgf) |
+| **波士顿咨询** | 会计/审计/咨询 | 2027校园招聘（中国区） | 审计 / 税务 / 咨询 / 风险顾问 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltp1o) |
+| **益普索** | 会计/审计/咨询 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsxp1) |
+| **科尔尼** | 会计/审计/咨询 | 2027校园招聘（大中华区） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu6tf) |
+| **立信会计师事务所** | 会计/审计/咨询 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltlgv) |
+| **罗兰贝格** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltghq) |
+| **美世** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltxcn) |
+| **致同会计师事务所** | 会计/审计/咨询 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flud2y) |
+| **贝恩咨询** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrxox) |
+| **韦莱韬悦** | 会计/审计/咨询 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flthj7) |
+| **麦肯锡** | 会计/审计/咨询 | 2027届校园招聘 | 审计 / 税务 / 咨询 / 风险顾问 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluxdf) |
+| **中信金融资产** | 保险/综合金融 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqvry) |
+| **中信集团** | 保险/综合金融 | 2027年联合校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsz2u) |
+| **中国东方资产** | 保险/综合金融 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrsdr) |
+| **中国人保** | 保险/综合金融 | 2027届校园招聘 | 综合类、科技类 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flutoy) |
+| **中国人寿** | 保险/综合金融 | 2027届校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrpzf) |
+| **中国信保** | 保险/综合金融 | 2027届校园招聘 | 运营、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrlro) |
+| **中国信达** | 保险/综合金融 | 2027年度校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt73c) |
+| **中国太保** | 保险/综合金融 | 2027届校园招聘（太保产险） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltkys) |
+| **中国太平** | 保险/综合金融 | 2026年秋季校园招聘（面向27届） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flut53) |
+| **中国平安** | 保险/综合金融 | 2027届全球校园招聘 | 产品、运营、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluiq3) |
+| **中国银联** | 保险/综合金融 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqug3) |
+| **中国长城资产** | 保险/综合金融 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqqmg) |
+| **友邦保险** | 保险/综合金融 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flreug) |
+| **新华保险** | 保险/综合金融 | 新华保险河南分公司2027秋季校园… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqr40) |
+| **泰康保险** | 保险/综合金融 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsm5q) |
+| **阳光保险** | 保险/综合金融 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flv0h0) |
+| **滴滴出行** | 出行/互联网 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfzfom) |
+| **金山办公** | 办公软件 | 2027届实习招聘 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gg0w8l) |
+| **宁德时代** | 动力电池/新能源 | 2027届全球校招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/catl) |
+| **万华化学** | 化工/材料/钢铁 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8batw) |
+| **三棵树** | 化工/材料/钢铁 | 2027届校园招聘 | 研发、供应链、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aciw) |
+| **中国宝武** | 化工/材料/钢铁 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8acbr) |
+| **中国建材集团** | 化工/材料/钢铁 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89qhk) |
+| **中国铝业集团** | 化工/材料/钢铁 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87wfo) |
+| **南山集团** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89e7q) |
+| **卫星化学** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n881k5) |
+| **巴斯夫** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89vkb) |
+| **恒力集团** | 化工/材料/钢铁 | 2027届秋季校园招聘（恒力石化大… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bixc) |
+| **杜邦** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8agyc) |
+| **林德** | 化工/材料/钢铁 | 2027校园招聘（林德工程） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8avwv) |
+| **沙钢集团** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | - |
+| **河钢集团** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aajl) |
+| **海螺集团** | 化工/材料/钢铁 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88tr9) |
+| **液化空气** | 化工/材料/钢铁 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bzk8) |
+| **科思创** | 化工/材料/钢铁 | 2027届培训生项目（中国） | 培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88nu7) |
+| **索尔维** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89h10) |
+| **紫金矿业** | 化工/材料/钢铁 | 2027届全球校园招聘 | 工艺与制造 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b8zn) |
+| **荣盛石化** | 化工/材料/钢铁 | 2027届全球校园招聘（荣盛集团） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b4kn) |
+| **赢创工业** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bzx0) |
+| **阿科玛** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b5rp) |
+| **陶氏** | 化工/材料/钢铁 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8903e) |
+| **鞍钢集团** | 化工/材料/钢铁 | 2027年度校园招聘（北京研究院） | 待补原始资料 | 27届 | 已核实27届校招 | - |
+| **首钢集团** | 化工/材料/钢铁 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89dyh) |
+| **GE医疗** | 医药/生物科技 | 2027届校园招聘 | 技术研发 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bosn) |
+| **上海医药** | 医药/生物科技 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrd3f) |
+| **中国生物制药** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltrah) |
+| **丹纳赫** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bdly) |
+| **乐普医疗** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flree2) |
+| **信达生物** | 医药/生物科技 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltck0) |
+| **凯莱英** | 医药/生物科技 | 2027届校园招聘 | 技术研发 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flugu1) |
+| **勃林格殷格翰** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flry53) |
+| **华润医药** | 医药/生物科技 | 2027届联合校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt35r) |
+| **君实生物** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltkjm) |
+| **国药集团** | 医药/生物科技 | 2027届「星耀计划」校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrbzt) |
+| **复星医药** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrvjl) |
+| **安进** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89lyv) |
+| **康龙化成** | 医药/生物科技 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu1g8) |
+| **强生** | 医药/生物科技 | 强生中国2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsfm6) |
+| **恒瑞医药** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltnt1) |
+| **扬子江药业** | 医药/生物科技 | 2027届校园招聘 | 工艺与制造、产品、市场与销售、医药研发与临床 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flusiv) |
+| **拜耳** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsylc) |
+| **武田制药** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8azex) |
+| **波士顿科学** | 医药/生物科技 | 2027届校园招聘（亚太区服务中心） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n883vr) |
+| **泰格医药** | 医药/生物科技 | 2027届校园招聘 | 临床研究监查、临床研究协调、数据协调、医学编辑 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flunur) |
+| **百济神州** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluej5) |
+| **石药集团** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsdoc) |
+| **礼来** | 医药/生物科技 | 2027 Campus Progr… | 公司事务与政策管培生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrvzi) |
+| **罗氏** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltroq) |
+| **美敦力** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bkeo) |
+| **翰森制药** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrc9s) |
+| **联影医疗** | 医药/生物科技 | 2027届实习生专项 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt93v) |
+| **药明康德** | 医药/生物科技 | 2027届校园招聘 | 运营、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu8ng) |
+| **药明生物** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flugtf) |
+| **葛兰素史克** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flryhp) |
+| **西门子医疗** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89uzs) |
+| **诺华** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluytf) |
+| **诺和诺德** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltrbo) |
+| **赛诺菲** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsmws) |
+| **赛默飞世尔** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bsiy) |
+| **赫力昂** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8a0mf) |
+| **辉瑞** | 医药/生物科技 | 2027届管理培训生项目（中国） | 管理培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrxkh) |
+| **迈瑞医疗** | 医药/生物科技 | 2027届校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltns8) |
+| **阿斯利康** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsuwp) |
+| **雅培** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87o8f) |
+| **飞利浦** | 医药/生物科技 | 2027校园招聘（珠海） | 生产管理培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88vrk) |
+| **鱼跃医疗** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flspnu) |
+| **默沙东** | 医药/生物科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsnai) |
+| **齐鲁制药** | 医药/生物科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flslll) |
+| **英特尔** | 半导体 | 2027届中国校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfxyfq) |
+| **高通** | 半导体 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gg0xs1) |
+| **英伟达** | 半导体/人工智能 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/nvidia) |
+| **三星电子** | 半导体/消费电子 | 三星中国半导体2027届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfxzfl) |
+| **AMD** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfz9o) |
+| **ASML** | 半导体/芯片/设备 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfuza) |
+| **KLA** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seypo) |
+| **SK海力士** | 半导体/芯片/设备 | 2027届校园招聘（SK海力士大连） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shgxz) |
+| **中微公司** | 半导体/芯片/设备 | 2027届「登峰计划」校园招聘规划 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfqu4) |
+| **中芯国际** | 半导体/芯片/设备 | 2027届校园招聘 | 技术研发、工艺工程、智能制造等 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfjeq) |
+| **兆易创新** | 半导体/芯片/设备 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgsmc) |
+| **北方华创** | 半导体/芯片/设备 | 北方华创微电子2027届全球校园招聘 | 技术研发、技术销售、技术支持、业务赋能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfp0y) |
+| **华大九天** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shesk) |
+| **华虹集团** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siree) |
+| **卓胜微** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siobl) |
+| **圣邦股份** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shqvb) |
+| **地平线** | 半导体/芯片/设备 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sekg5) |
+| **寒武纪** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sifl0) |
+| **应用材料** | 半导体/芯片/设备 | 2027届秋季校园招聘 | 客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shcpt) |
+| **德州仪器** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgrh5) |
+| **恩智浦** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siryt) |
+| **意法半导体** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sii8v) |
+| **汇顶科技** | 半导体/芯片/设备 | 2027届校园招聘 | 芯片设计、软件、算法、硬件、芯片测试、封装工艺、质量和现场应用 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siqny) |
+| **泛林集团** | 半导体/芯片/设备 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97si0sy) |
+| **澜起科技** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sinlm) |
+| **瑞芯微** | 半导体/芯片/设备 | 2027届校园招聘 | 技术研发、算法与人工智能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgka7) |
+| **盛美上海** | 半导体/芯片/设备 | 2027校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shx58) |
+| **紫光展锐** | 半导体/芯片/设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sesnv) |
+| **纳芯微** | 半导体/芯片/设备 | 2027届校园招聘 | 技术研发、芯片与半导体 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgc9p) |
+| **美光科技** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shdv1) |
+| **联发科** | 半导体/芯片/设备 | 2027届实习生招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgpia) |
+| **芯动科技** | 半导体/芯片/设备 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sggcl) |
+| **芯原股份** | 半导体/芯片/设备 | 2027届校园招聘 | 芯片与半导体 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgkdp) |
+| **英飞凌** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfygm) |
+| **豪威集团** | 半导体/芯片/设备 | 2027届秋季校园招聘 | 算法与人工智能、硬件与电子、芯片与半导体 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97silab) |
+| **长江存储** | 半导体/芯片/设备 | 2027届全球校园招聘 | 电路设计、工艺、工程技术、品质与可靠性、系统解决方案、IT、市场销售等 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfqy5) |
+| **长鑫存储** | 半导体/芯片/设备 | 长鑫集电（北京）2027届校园招聘 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sekwa) |
+| **闻泰科技** | 半导体/芯片/设备 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sg22l) |
+| **黑芝麻智能** | 半导体/芯片/设备 | 2027届校园招聘 | 芯片与半导体 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfk51) |
+| **携程集团** | 在线旅游 | 27届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfxxem) |
+| **万科** | 地产/商业运营/物业 | 2027校园招聘（万科泊寓） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87qhv) |
+| **中海地产** | 地产/商业运营/物业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89scx) |
+| **保利发展** | 地产/商业运营/物业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8a7ql) |
+| **华润置地** | 地产/商业运营/物业 | 2027届校园招聘 | 运营、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8a3kk) |
+| **建发房产** | 地产/商业运营/物业 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ateg) |
+| **招商蛇口** | 地产/商业运营/物业 | 2027届「新航程」校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8adtu) |
+| **新城控股** | 地产/商业运营/物业 | 2027届校园招聘 | 财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ati5) |
+| **滨江集团** | 地产/商业运营/物业 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ahhx) |
+| **绿城中国** | 地产/商业运营/物业 | 2027届校园招聘 | 市场与销售、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87psi) |
+| **融通集团** | 地产/商业运营/物业 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88aiw) |
+| **越秀地产** | 地产/商业运营/物业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b3kj) |
+| **金地集团** | 地产/商业运营/物业 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89dsp) |
+| **龙湖集团** | 地产/商业运营/物业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8avvi) |
+| **中欧基金** | 基金/资产管理 | 2027届实习招聘 | 运营 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluaqe) |
+| **华夏基金** | 基金/资产管理 | 2026年暑期实习生招聘（面向27… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrxl6) |
+| **南方基金** | 基金/资产管理 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrfog) |
+| **博时基金** | 基金/资产管理 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrss4) |
+| **嘉实基金** | 基金/资产管理 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrz0z) |
+| **富国基金** | 基金/资产管理 | 2027届实习招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flunco) |
+| **工银瑞信基金** | 基金/资产管理 | 2027年度校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrzzi) |
+| **广发基金** | 基金/资产管理 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrivs) |
+| **招商基金** | 基金/资产管理 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt77z) |
+| **易方达基金** | 基金/资产管理 | 2027届秋季校园招聘 | 市场与销售、运营、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqq3b) |
+| **汇添富基金** | 基金/资产管理 | 2027秋季校园招聘（IT专场） | IT | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrytk) |
+| **鹏华基金** | 基金/资产管理 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltmte) |
+| **ABB** | 工业/机械/电气设备 | 2027届校园招聘 | 研发 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89q60) |
+| **SMC** | 工业/机械/电气设备 | 2027届校园招聘 | 软件开发 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8afou) |
+| **三一集团** | 工业/机械/电气设备 | 2027届秋季校园招聘 | 数据 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n884na) |
+| **三菱电机** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88su2) |
+| **上海电气** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89msc) |
+| **东方电气** | 工业/机械/电气设备 | 2027年校园招聘（东方电机） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89ofq) |
+| **中国电气装备** | 工业/机械/电气设备 | 2027届校园招聘 | 市场与销售、供应链、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8axlv) |
+| **中国重汽** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b5tm) |
+| **中控技术** | 工业/机械/电气设备 | 2027届校园招聘 | 软件开发、算法与人工智能、硬件与电子、工艺与制造、市场与销售 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88nsf) |
+| **中联重科** | 工业/机械/电气设备 | 2027届校园招聘 | 研发、算法与人工智能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bpke) |
+| **伊顿** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n888ew) |
+| **哈尔滨电气集团** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89wec) |
+| **国机集团** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bcqn) |
+| **埃斯顿** | 工业/机械/电气设备 | 2027全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88ihf) |
+| **基恩士** | 工业/机械/电气设备 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bioj) |
+| **平高集团** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bt4i) |
+| **徐工集团** | 工业/机械/电气设备 | 2027届校园招聘 | 研发、软件开发、硬件与电子、工艺与制造、市场与销售、供应链、财务与职能… | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87vm1) |
+| **新松机器人** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89okh) |
+| **施耐德电气** | 工业/机械/电气设备 | 2027秋季校园招聘 | 商业、研发、供应链、项目培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87dd1) |
+| **柳工** | 工业/机械/电气设备 | 2027届校园招聘 | 工艺与制造 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n888jg) |
+| **欧姆龙** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89zrh) |
+| **汇川技术** | 工业/机械/电气设备 | 2027届校园招聘 | 市场与销售、供应链、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bu8q) |
+| **泰科电子** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8awxz) |
+| **潍柴动力** | 工业/机械/电气设备 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8akck) |
+| **特变电工** | 工业/机械/电气设备 | 2027届校园招聘 | 工艺与制造、市场与销售 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89epl) |
+| **罗克韦尔自动化** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bryv) |
+| **艾默生** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89m1o) |
+| **许继电气** | 工业/机械/电气设备 | 2027届秋季校园招聘 | 软件开发、硬件与电子、市场与销售、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88lfj) |
+| **费斯托** | 工业/机械/电气设备 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88nf6) |
+| **霍尼韦尔** | 工业/机械/电气设备 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88oea) |
+| **西门子** | 工业自动化 | 2027届秋招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfz1ng) |
+| **上海建工** | 建筑/工程/轨道交通 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ay0s) |
+| **上海申通地铁集团** | 建筑/工程/轨道交通 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88akl) |
+| **中国中冶** | 建筑/工程/轨道交通 | 2027校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8axk3) |
+| **中国中车** | 建筑/工程/轨道交通 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87iwv) |
+| **中国中铁** | 建筑/工程/轨道交通 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88wyn) |
+| **中国交建** | 建筑/工程/轨道交通 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89gdd) |
+| **中国建筑** | 建筑/工程/轨道交通 | 中建一局2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89ado) |
+| **中国通号** | 建筑/工程/轨道交通 | 2027届校园招聘（北交大专场） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8altc) |
+| **中国铁塔** | 建筑/工程/轨道交通 | 2027年秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8apc3) |
+| **中国铁建** | 建筑/工程/轨道交通 | 2027届校园招聘（中国铁建投资集… | 待补原始资料 | 27届 | 已核实27届校招 | - |
+| **广州地铁集团** | 建筑/工程/轨道交通 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89rcw) |
+| **深圳地铁集团** | 建筑/工程/轨道交通 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bcxn) |
+| **隧道股份** | 建筑/工程/轨道交通 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88hz3) |
+| **中粮集团** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqrbv) |
+| **五粮液** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrk7p) |
+| **亿滋国际** | 快消/食品饮料 | 2027管理培训生校园招聘 | 管理培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrpws) |
+| **伊利集团** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt8pc) |
+| **保乐力加** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flugwh) |
+| **元气森林** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu8rc) |
+| **农夫山泉** | 快消/食品饮料 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluyqq) |
+| **卡夫亨氏** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsnik) |
+| **双汇发展** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsinz) |
+| **可口可乐** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu28n) |
+| **喜力** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltjj0) |
+| **嘉士伯** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltheh) |
+| **娃哈哈** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluycq) |
+| **安琪酵母** | 快消/食品饮料 | 2027年校园招聘 | 技术研发、管培、市场业务、生产制造 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flr6x2) |
+| **宝洁** | 快消/食品饮料 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsosi) |
+| **帝亚吉欧** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flreau) |
+| **康师傅** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltgg1) |
+| **新希望集团** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt9rn) |
+| **李锦记** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flr5k9) |
+| **正大集团** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsfps) |
+| **泸州老窖** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flr8wx) |
+| **海天味业** | 快消/食品饮料 | 2027届全球校园招聘 | 工艺与制造、产品、供应链、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsfsd) |
+| **温氏股份** | 快消/食品饮料 | 2027届秋季校园招聘 | 供应链、工程与电力 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrrof) |
+| **牧原股份** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsfp8) |
+| **玛氏** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluupq) |
+| **百事公司** | 快消/食品饮料 | 2027校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltky8) |
+| **百威亚太** | 快消/食品饮料 | 2027管理培训生项目（中国） | GMT、TMT | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flr4jw) |
+| **益海嘉里金龙鱼** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsihi) |
+| **统一企业中国** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrw0b) |
+| **联合利华** | 快消/食品饮料 | 2027管理培训生项目 | 研发、人力资源、财务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fls7uf) |
+| **蒙牛集团** | 快消/食品饮料 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flswnv) |
+| **贵州茅台** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt8x6) |
+| **费列罗** | 快消/食品饮料 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flv1fx) |
+| **达能** | 快消/食品饮料 | 2027校园招聘 | 医药管培生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqytn) |
+| **雀巢** | 快消/食品饮料 | 雀巢中国2027校园招聘 | 管培生：市场、销售、研发、供应链、财务、人力、跨境电商、技术、医学事务等 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw0cob4fp) |
+| **青岛啤酒** | 快消/食品饮料 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsnz4) |
+| **百度** | 搜索/人工智能 | 27届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/baidu) |
+| **谷歌** | 搜索/人工智能 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gg0l2w) |
+| **中信出版** | 教育/传媒/出版 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n888bn) |
+| **中国出版集团** | 教育/传媒/出版 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88hom) |
+| **作业帮** | 教育/传媒/出版 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n895ph) |
+| **分众传媒** | 教育/传媒/出版 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87ymd) |
+| **好未来** | 教育/传媒/出版 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n881pl) |
+| **学大教育** | 教育/传媒/出版 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | - |
+| **新东方** | 教育/传媒/出版 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8am78) |
+| **猿辅导** | 教育/传媒/出版 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ba3h) |
+| **芒果超媒** | 教育/传媒/出版 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aei0) |
+| **蓝色光标** | 教育/传媒/出版 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88xzf) |
+| **高途** | 教育/传媒/出版 | 2027校园招聘（一对一主讲老师） | 一对一主讲老师 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88u8z) |
+| **中创新航** | 新能源/电池/光伏 | 2027届校园招聘 | 硬件与电子、工程与电力 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sersi) |
+| **亿纬锂能** | 新能源/电池/光伏 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfcyc) |
+| **华友钴业** | 新能源/电池/光伏 | 2027届校园招聘 | 财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seppp) |
+| **国轩高科** | 新能源/电池/光伏 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sembd) |
+| **天合光能** | 新能源/电池/光伏 | 2027届全球校园招聘 | 技术研发、供应链、财务与职能、工程与电力 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siqmm) |
+| **天齐锂业** | 新能源/电池/光伏 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfqoi) |
+| **明阳智能** | 新能源/电池/光伏 | 2027全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sigue) |
+| **晶澳科技** | 新能源/电池/光伏 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | - |
+| **晶科能源** | 新能源/电池/光伏 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgyds) |
+| **欣旺达** | 新能源/电池/光伏 | 2027届全球秋季校园招聘 | 技术研发、算法与人工智能、硬件与电子、工艺与制造、市场与销售、财务与职… | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh2op) |
+| **正泰集团** | 新能源/电池/光伏 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sib5a) |
+| **蜂巢能源** | 新能源/电池/光伏 | 2027届校园招聘 | 技术研发、工艺与制造 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfnrz) |
+| **赣锋锂业** | 新能源/电池/光伏 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sel6v) |
+| **远景科技集团** | 新能源/电池/光伏 | 2027届秋季校园招聘（远景能源） | 应届培训生、轮岗培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sg0cw) |
+| **通威股份** | 新能源/电池/光伏 | 2027届校园招聘 | 市场与销售、供应链、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sghyt) |
+| **金风科技** | 新能源/电池/光伏 | 2027届校园招聘 | 技术研发、市场与销售 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf5e7) |
+| **阳光电源** | 新能源/电池/光伏 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shzzc) |
+| **隆基绿能** | 新能源/电池/光伏 | 2027届校园招聘 | 算法与人工智能、工程与电力 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sei8l) |
+| **比亚迪** | 新能源汽车 | 2027届校招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfzfid) |
+| **特斯拉** | 新能源汽车 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/tesla) |
+| **海康威视** | 智能物联 | 2027届校招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfzt5o) |
+| **小米** | 智能硬件/汽车 | 27届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/xiaomi) |
+| **OPPO** | 智能终端 | 2027届校招及实习 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfx02f) |
+| **vivo** | 智能终端 | 2027届秋招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfyhpq) |
+| **联想集团** | 智能设备/计算机 | 2027届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfxpo4) |
+| **一汽集团** | 汽车/汽车科技 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sguqd) |
+| **上汽集团** | 汽车/汽车科技 | 2027届全球校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfubu) |
+| **东风汽车集团** | 汽车/汽车科技 | 2027届全球秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfwgo) |
+| **丰田汽车** | 汽车/汽车科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfa8t) |
+| **北汽集团** | 汽车/汽车科技 | 2027届全球校园招聘 | 工艺与制造、市场与销售、金融与风控、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfrqs) |
+| **吉利汽车** | 汽车/汽车科技 | 27届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfuzm) |
+| **大众汽车** | 汽车/汽车科技 | 一汽-大众2027全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgkvh) |
+| **大陆集团** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/continental) |
+| **奇瑞汽车** | 汽车/汽车科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfiav) |
+| **宝马** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sewuy) |
+| **小鹏汽车** | 汽车/汽车科技 | 2027届全球校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sid7u) |
+| **岚图汽车** | 汽车/汽车科技 | 2027届校园招聘 | 工艺与制造、供应链 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shqdr) |
+| **广汽集团** | 汽车/汽车科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sijpv) |
+| **延锋** | 汽车/汽车科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shr2i) |
+| **德赛西威** | 汽车/汽车科技 | 2027届全球校园招聘 | 算法与人工智能、产品、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgsku) |
+| **本田汽车** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfrxw) |
+| **极氪** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sflth) |
+| **梅赛德斯-奔驰** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfxvr) |
+| **沃尔沃汽车** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shabx) |
+| **法雷奥** | 汽车/汽车科技 | 2027秋季校园招聘（深圳） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97simnz) |
+| **理想汽车** | 汽车/汽车科技 | 2027届校园招聘 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shlqk) |
+| **电装** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sge7s) |
+| **福特汽车** | 汽车/汽车科技 | 2027校园招聘（中国） | 财务毕业培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sghxx) |
+| **舍弗勒** | 汽车/汽车科技 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf74z) |
+| **蔚来** | 汽车/汽车科技 | 27届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/nio) |
+| **赛力斯** | 汽车/汽车科技 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgdyw) |
+| **采埃孚** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgxy4) |
+| **长城汽车** | 汽车/汽车科技 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shqdl) |
+| **长安汽车** | 汽车/汽车科技 | 2027届校园招聘 | 技术研发、软件开发、算法与人工智能、工艺与制造、市场与销售、供应链、工… | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfyvp) |
+| **零跑汽车** | 汽车/汽车科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sg44f) |
+| **麦格纳** | 汽车/汽车科技 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shtzv) |
+| **博世** | 汽车科技/工业 | 博世中国2027届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/bosch) |
+| **苹果** | 消费电子 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfxzpk) |
+| **TCL科技** | 消费电子/智能硬件 | TCL 27届校园招聘（含TCL科… | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sewsz) |
+| **京东方** | 消费电子/智能硬件 | 2027届全球校园招聘 | 技术研发、工艺设备、品质、信息技术、供应链、营销、医疗等 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siokv) |
+| **传音控股** | 消费电子/智能硬件 | 2027届全球校园招聘 | 雏鹰校招及AI算法、AI产品等专项岗位 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shofb) |
+| **佳能** | 消费电子/智能硬件 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shbvb) |
+| **华星光电** | 消费电子/智能硬件 | 2027届秋季校园招聘 | 产品、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfqkj) |
+| **大华股份** | 消费电子/智能硬件 | 2027届全球校园招聘 | 客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shhbg) |
+| **大疆创新** | 消费电子/智能硬件 | 2027「拓疆者」校园招聘 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfwkd) |
+| **天马微电子** | 消费电子/智能硬件 | 2027届T-MAN校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfash) |
+| **安克创新** | 消费电子/智能硬件 | 2027届全球校园招聘 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sffqj) |
+| **影石创新** | 消费电子/智能硬件 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfwmd) |
+| **惠普** | 消费电子/智能硬件 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shozj) |
+| **戴尔科技** | 消费电子/智能硬件 | 2027届秋季校园招聘 | 供应链、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seymu) |
+| **松下** | 消费电子/智能硬件 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh88y) |
+| **格力电器** | 消费电子/智能硬件 | 2027届秋季校园招聘（南京站） | 结构设计、制冷技术、电气设计、电控软硬件 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shu9w) |
+| **歌尔股份** | 消费电子/智能硬件 | 2027届精英计划校园招聘 | 研发算法、工艺技术、职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shsfm) |
+| **海信集团** | 消费电子/智能硬件 | 2027届校园招聘 | 研发技术、供应链与制造、职能、营销 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgrkh) |
+| **海尔集团** | 消费电子/智能硬件 | 海尔智家2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh20t) |
+| **爱普生** | 消费电子/智能硬件 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfhwl) |
+| **石头科技** | 消费电子/智能硬件 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgxnn) |
+| **科沃斯** | 消费电子/智能硬件 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seh9b) |
+| **立讯精密** | 消费电子/智能硬件 | 2027届校园招聘 | 数据、供应链 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shxlr) |
+| **索尼** | 消费电子/智能硬件 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shsus) |
+| **罗技** | 消费电子/智能硬件 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgc9z) |
+| **美的集团** | 消费电子/智能硬件 | 2027届全球校园招聘（美的星） | 研发技术、制造技术、信息技术、供应链物流、国内和海外营销、财务金融、管理 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfbgp) |
+| **荣耀** | 消费电子/智能硬件 | 2027届校园招聘 | 服务解决方案管培生等，证据对应单岗 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sirvv) |
+| **萤石网络** | 消费电子/智能硬件 | 招聘实习生（2027届优先） | 人力资源招聘实习 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seumi) |
+| **蓝思科技** | 消费电子/智能硬件 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shise) |
+| **追觅科技** | 消费电子/智能硬件 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shtjq) |
+| **三七互娱** | 游戏/互动娱乐 | 2027年秋季校园招聘 | 游戏运营、美术设计、游戏研发、技术开发、策划、市场及职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shn2x) |
+| **叠纸游戏** | 游戏/互动娱乐 | 2027届秋季校园招聘（含官方秋季… | 技术研发、策划、美术、动画、市场运营、职能、音频 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgh0c) |
+| **吉比特** | 游戏/互动娱乐 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfjnx) |
+| **多益网络** | 游戏/互动娱乐 | 2027届校园招聘（秋招） | 程序、游戏与产品策划、艺术设计、市场运营、职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seh6v) |
+| **完美世界** | 游戏/互动娱乐 | 2027届秋季校园招聘 | 程序、美术设计、游戏策划、发行运营及职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfbun) |
+| **巨人网络** | 游戏/互动娱乐 | 2027届秋季校园招聘 | 游戏策划、游戏开发、美术、运营发行、项目管理、职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97setfg) |
+| **库洛游戏** | 游戏/互动娱乐 | 2027届秋季校园招聘 | 策划、技术、美术、音频、营销、职能、运营、项目管理 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sguuk) |
+| **心动网络** | 游戏/互动娱乐 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgmpu) |
+| **游族网络** | 游戏/互动娱乐 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfuz4) |
+| **米哈游** | 游戏/互动娱乐 | 2027届秋季校园招聘 | 程序技术、产品策划、美术表现、运营、市场商务、国际化、质量管理、综合 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/mihoyo) |
+| **莉莉丝游戏** | 游戏/互动娱乐 | 2027届秋季校园招聘 | 技术研发、产品与游戏策划等，按校招岗位分类 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seklh) |
+| **鹰角网络** | 游戏/互动娱乐 | 2027届秋季校园招聘 | 程序技术、产品策划、美术、发行市场、质量管理、综合职能 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgtda) |
+| **网易** | 游戏/互联网 | 网易雷火2027届秋招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfynlv) |
+| **DHL** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8btmy) |
+| **UPS** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ayyj) |
+| **万豪国际** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88esr) |
+| **上海机场集团** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8azef) |
+| **中国东航** | 物流/供应链/交通/酒店 | 2027全球校园招聘 | 地面岗位 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88hck) |
+| **中国南航** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bzle) |
+| **中国国航** | 物流/供应链/交通/酒店 | 2027届高校毕业生校园招聘（统招… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bxqr) |
+| **中国邮政集团** | 物流/供应链/交通/酒店 | 中国邮政集团广东省分公司2027年… | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aoni) |
+| **中外运** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88br3) |
+| **中远海运集团** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aiht) |
+| **中通快递** | 物流/供应链/交通/酒店 | 2027届校园招聘（中通快运） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89ztd) |
+| **京东物流** | 物流/供应链/交通/酒店 | 2027届校园招聘（新锐之星） | 物流经营、运营、销售、客服 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87pk8) |
+| **华住集团** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8atkd) |
+| **厦门航空** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88zth) |
+| **圆通速递** | 物流/供应链/交通/酒店 | 2027校园招聘（精彩计划） | 待补原始资料 | 27届 | 已核实27届校招 | - |
+| **希尔顿** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bj8j) |
+| **德邦股份** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8acbn) |
+| **春秋航空** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8amq9) |
+| **极兔速递** | 物流/供应链/交通/酒店 | 2027届校园招聘（东南大学宣讲专… | IT产研 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89eea) |
+| **洲际酒店集团** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8anro) |
+| **海南航空** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bl9q) |
+| **深圳航空** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89zg6) |
+| **申通快递** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88ssp) |
+| **联邦快递** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ax6q) |
+| **菜鸟集团** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 研发、算法与人工智能、产品、运营、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b7tx) |
+| **达飞海运** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88mzs) |
+| **锦江国际** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n892e6) |
+| **雅高集团** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89ayd) |
+| **韵达股份** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bupq) |
+| **顺丰控股** | 物流/供应链/交通/酒店 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88345) |
+| **首都机场集团** | 物流/供应链/交通/酒店 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88pel) |
+| **马士基** | 物流/供应链/交通/酒店 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88qgb) |
+| **拼多多** | 电商 | 2027届校招 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/pdd) |
+| **亚马逊** | 电商/云计算 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/amazon) |
+| **快手** | 短视频/互联网 | 2027届快Star计划 | 技术研发 / 算法 / 产品经理 / 运营 / 商业分析 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfyaec) |
+| **Meta** | 社交/人工智能 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfyenj) |
+| **北森人力** | 综合 | 2027届校园招聘 | 研发、产品、交付服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pydpboerm) |
+| **上海家化** | 美妆/个护/日化 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrcj1) |
+| **拜尔斯道夫** | 美妆/个护/日化 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flswog) |
+| **欧莱雅** | 美妆/个护/日化 | 2027中国管理培训生招聘 | 管理培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flqzqy) |
+| **汉高** | 美妆/个护/日化 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsydc) |
+| **珀莱雅** | 美妆/个护/日化 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrk3y) |
+| **立白集团** | 美妆/个护/日化 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flquxx) |
+| **维达国际** | 美妆/个护/日化 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flryvt) |
+| **花王** | 美妆/个护/日化 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flub6m) |
+| **蓝月亮** | 美妆/个护/日化 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltwnu) |
+| **贝泰妮** | 美妆/个护/日化 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltglg) |
+| **资生堂** | 美妆/个护/日化 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsgvc) |
+| **金佰利** | 美妆/个护/日化 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flte2p) |
+| **雅诗兰黛集团** | 美妆/个护/日化 | 2027年管理培训生项目（暑期实习… | 管理培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrvn8) |
+| **高露洁棕榄** | 美妆/个护/日化 | 2027校园招聘（中国） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluvvl) |
+| **三峡集团** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87h3q) |
+| **中国中化** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87ewd) |
+| **中国五矿** | 能源/电力/公用事业 | 2027年度校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88rg7) |
+| **中国化学工程集团** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89dkz) |
+| **中国华电** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88uas) |
+| **中国华能** | 能源/电力/公用事业 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8asyo) |
+| **中国国新** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8adl3) |
+| **中国大唐** | 能源/电力/公用事业 | 2027年高校毕业生招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89gn4) |
+| **中国海油** | 能源/电力/公用事业 | 2027届校园招聘 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88zol) |
+| **中国燃气** | 能源/电力/公用事业 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8afsb) |
+| **中国电建** | 能源/电力/公用事业 | 2027年校园招聘（中国电建河南工… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88acm) |
+| **中国石化** | 能源/电力/公用事业 | 2027年度毕业生招聘 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89z8b) |
+| **中国石油** | 能源/电力/公用事业 | 2026年秋季高校毕业生招聘（面向… | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88khe) |
+| **中国能建** | 能源/电力/公用事业 | 2027届全球校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88fmm) |
+| **中国节能** | 能源/电力/公用事业 | 2027校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89ve2) |
+| **中国诚通** | 能源/电力/公用事业 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89xji) |
+| **中广核** | 能源/电力/公用事业 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88ddj) |
+| **中核集团** | 能源/电力/公用事业 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88bdv) |
+| **华润集团** | 能源/电力/公用事业 | 2027届校园招聘 | 工艺与制造、金融与风控、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8askz) |
+| **南方电网** | 能源/电力/公用事业 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87llo) |
+| **国家电投** | 能源/电力/公用事业 | 2027年应届毕业生招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89uog) |
+| **国家电网** | 能源/电力/公用事业 | 2027年高校毕业生招聘第一批 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8a2fr) |
+| **国家能源集团** | 能源/电力/公用事业 | 2027年度高校毕业生统招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88wqg) |
+| **国投集团** | 能源/电力/公用事业 | 2027年度应届毕业生招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bcov) |
+| **招商局集团** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8arbk) |
+| **新奥集团** | 能源/电力/公用事业 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b22c) |
+| **深圳能源** | 能源/电力/公用事业 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89t3c) |
+| **申能集团** | 能源/电力/公用事业 | 2027届实习招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n87i9x) |
+| **中国兵器工业集团** | 航空航天/军工/电子信息 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aqis) |
+| **中国兵器装备集团** | 航空航天/军工/电子信息 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | - |
+| **中国商飞** | 航空航天/军工/电子信息 | 2026年秋季校园招聘（商飞软件，… | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8b23o) |
+| **中国电子信息产业集团** | 航空航天/军工/电子信息 | 2027届校园招聘 | 技术研发、软件开发、算法与人工智能、硬件与电子、市场与销售、财务与职能… | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88tyk) |
+| **中国电子科技集团** | 航空航天/军工/电子信息 | 中国电科第十研究所2027届秋季校… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n89hxl) |
+| **中国航天科工集团** | 航空航天/军工/电子信息 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88uxa) |
+| **中国航天科技集团** | 航空航天/军工/电子信息 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | - |
+| **中国航空发动机集团** | 航空航天/军工/电子信息 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n88tsc) |
+| **中国航空工业集团** | 航空航天/军工/电子信息 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8921j) |
+| **中国船舶集团** | 航空航天/军工/电子信息 | 2027届高校毕业生校园招聘 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8arnl) |
+| **哔哩哔哩** | 视频/社区 | 2027届实习招聘 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/bilibili) |
+| **东吴证券** | 证券/投资银行 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flstxm) |
+| **东方证券** | 证券/投资银行 | 2026、2027届硕博校园招聘 | 研究、投行、量化开发、销售交易、跨境业务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flubul) |
+| **东方财富** | 证券/投资银行 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltud3) |
+| **中信建投证券** | 证券/投资银行 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flshi6) |
+| **中信证券** | 证券/投资银行 | 2027届校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsjkg) |
+| **中国银河证券** | 证券/投资银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flr6ij) |
+| **中泰证券** | 证券/投资银行 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt9bg) |
+| **中金公司** | 证券/投资银行 | 2027届校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltozs) |
+| **光大证券** | 证券/投资银行 | 2027校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsiku) |
+| **兴业证券** | 证券/投资银行 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsog5) |
+| **华泰证券** | 证券/投资银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt4wz) |
+| **国信证券** | 证券/投资银行 | 2027届校园招聘 | 算法与人工智能、产品、市场与销售、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsgxg) |
+| **国投证券** | 证券/投资银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrngg) |
+| **国泰海通证券** | 证券/投资银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrhap) |
+| **富途控股** | 证券/投资银行 | 2027应届生招聘（富途网络科技深… | 智能研发与运维平台工程师 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrqke) |
+| **广发证券** | 证券/投资银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsekj) |
+| **招商证券** | 证券/投资银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsy6m) |
+| **摩根士丹利** | 证券/投资银行 | 27届校招 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flutww) |
+| **摩根大通** | 证券/投资银行 | 27届校招 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltmxj) |
+| **浙商证券** | 证券/投资银行 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flurnk) |
+| **瑞银集团** | 证券/投资银行 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt3sc) |
+| **申万宏源** | 证券/投资银行 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu1an) |
+| **财通证券** | 证券/投资银行 | 2027届校园招聘提前批 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flutuw) |
+| **长江证券** | 证券/投资银行 | 2027届集团联合校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt616) |
+| **高盛** | 证券/投资银行 | 27届校招 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt9sj) |
+| **微软** | 软件/云计算 | 27届校招 | 仅有来源索引 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/microsoft) |
+| **华为** | 通信/ICT | 27届校招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/huawei) |
+| **中国信科** | 通信/运营商 | 中国信科集团武汉虹信技术服务202… | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8eaf1) |
+| **中国广电** | 通信/运营商 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8csyh) |
+| **中国电信** | 通信/运营商 | 中国电信广东公司2027秋季校园招聘 | 客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8fbal) |
+| **中国移动** | 通信/运营商 | 27届校招 | 待补原始资料 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/china-mobile) |
+| **中国联通** | 通信/运营商 | 中国联通湖南省分公司2027校园招聘 | 运营 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9n8clqk) |
+| **中兴通讯** | 通信设备 | 2027届秋招 | 研发工程 / 工艺制造 / 供应链 / 职能管培 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfzi0q) |
+| **蚂蚁集团** | 金融科技 | 2027届秋季校招 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | - | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28ne0gfx0dq) |
+| **三井住友银行** | 银行 | 2027秋季校园招聘（中国） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsuqk) |
+| **上海农商银行** | 银行 | 2027校园招聘 | 管理培训生、业务培训生、业务储备生、营销培训生、营运培训生、AI+FI… | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgpoj) |
+| **上海银行** | 银行 | 2027届校园招聘 | 运营、金融与风控、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shg69) |
+| **中信银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shm4p) |
+| **中国光大银行** | 银行 | 2027届秋季校园招聘（北京分行） | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgwth) |
+| **中国农业发展银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrq7c) |
+| **中国农业银行** | 银行 | 2027年度校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf5av) |
+| **中国工商银行** | 银行 | 2027届校园招聘 | 财务与职能、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgs5z) |
+| **中国建设银行** | 银行 | 2027年度校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfdns) |
+| **中国民生银行** | 银行 | 2027届校园招聘（武汉分行） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfdqj) |
+| **中国进出口银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltvza) |
+| **中国邮政储蓄银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97si3tx) |
+| **中国银行** | 银行 | 2027届全球校园招聘 | 研发、数据、客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgpvj) |
+| **交通银行** | 银行 | 2027年度校园招聘 | 总行应届生项目、金融科技、营销、营运 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sf5ka) |
+| **兴业银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfnzb) |
+| **北京银行** | 银行 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shc8n) |
+| **华侨银行** | 银行 | 2027届校园招聘 | 客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltg5i) |
+| **华夏银行** | 银行 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sg9v5) |
+| **南京银行** | 银行 | 2027届全球校园招聘 | 金融与风控 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfjlk) |
+| **厦门银行** | 银行 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flse6m) |
+| **国家开发银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluo0v) |
+| **宁波银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgbh5) |
+| **平安银行** | 银行 | 2027届秋季校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sfebr) |
+| **广发银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sirfa) |
+| **广州农商银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sezd7) |
+| **广州银行** | 银行 | 2027届校园招聘 | 金融与风控 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgtqi) |
+| **徽商银行** | 银行 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sejjq) |
+| **恒丰银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shqdq) |
+| **成都银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sehpr) |
+| **招商银行** | 银行 | 2027届秋季校园招聘 | 金融科技 / 管培生 / 业务营销 / 风险合规 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97seeld) |
+| **星展银行** | 银行 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltdr8) |
+| **杭州银行** | 银行 | 2027届秋季校园招聘 | 软件开发 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sgrhf) |
+| **汇丰银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fls8yq) |
+| **江苏银行** | 银行 | 2027届校园招聘（徐州分行） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh93c) |
+| **浙商银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shnry) |
+| **浦发银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97sh71p) |
+| **深圳农商银行** | 银行 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97siq3j) |
+| **渣打银行** | 银行 | 2027 Coverage Ban… | 企业客户业务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flswvj) |
+| **渤海银行** | 银行 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw97shvn1) |
+| **花旗银行** | 银行 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluwby) |
+| **重庆农商银行** | 银行 | 2027年校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flv0ja) |
+| **重庆银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flswk6) |
+| **长沙银行** | 银行 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltw6z) |
+| **青岛银行** | 银行 | 2027届秋季校园招聘 | 客户与技术服务 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltplq) |
+| **优衣库** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrmq4) |
+| **名创优品** | 零售/服饰/餐饮 | 2027届校园招聘 | 市场与销售 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltqbv) |
+| **喜茶** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltbvk) |
+| **安踏集团** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsjuw) |
+| **宜家** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/inter-ikea) |
+| **山姆会员商店** | 零售/服饰/餐饮 | 2027校园招聘（门店管培生） | 门店管培生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltmdt) |
+| **斯凯奇** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrotk) |
+| **星巴克** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsdso) |
+| **李宁** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsidm) |
+| **森马** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flueno) |
+| **永辉超市** | 零售/服饰/餐饮 | 2027届校园招聘 | 软件开发、算法与人工智能、产品、数据、运营、供应链、财务与职能 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsorj) |
+| **沃尔玛** | 零售/服饰/餐饮 | 2027届校园招聘（中国） | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluwum) |
+| **泡泡玛特** | 零售/服饰/餐饮 | 2027秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrzqv) |
+| **波司登** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fltvfh) |
+| **海底捞** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluupd) |
+| **特步集团** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsyji) |
+| **瑞幸咖啡** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flualx) |
+| **百胜中国** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flu7j8) |
+| **耐克** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 已核实招聘入口 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flt7jl) |
+| **茶百道** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrhtk) |
+| **蜜雪冰城** | 零售/服饰/餐饮 | 2027届校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fluqf3) |
+| **迪卡侬** | 零售/服饰/餐饮 | 2027届秋季校园招聘 | 待补原始资料 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flsqcl) |
+| **阿迪达斯** | 零售/服饰/餐饮 | 2027校园招聘（管理培训生） | 管理培训生 | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fls5cv) |
+| **霸王茶姬** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9fls1am) |
+| **麦当劳** | 零售/服饰/餐饮 | 2027届IT校园招聘（中国） | IT | 27届 | 已核实27届校招 | [查看攻略](https://www.zhiyincareer.com/company/zy-reczz28pw9flrvjc) |
+| **麦德龙** | 零售/服饰/餐饮 | 27届校招 | 待补原始资料 | 27届 | 仅见历史资料 | - |
 
 ---
 *说明：以上为基于公开资料整理的常见测评形式与高频题型练习参考，具体以各企业官方笔试通知为准。*

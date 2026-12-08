@@ -30,9 +30,11 @@ CN_TZ = timezone(timedelta(hours=8))
 
 OVERSEAS_KEYWORDS = (
     "海外", "北美", "美国", "英国", "欧洲", "香港", "澳门", "新加坡", "日本",
-    "澳洲", "澳大利亚", "加拿大", "global", "overseas", "us", "uk", "sg", "hk",
+    "澳洲", "澳大利亚", "加拿大", "德国", "法国", "爱尔兰", "荷兰", "瑞士",
+    "global", "overseas", "us", "uk", "sg", "hk", "europe", "singapore",
 )
-CLOSED_KEYWORDS = ("已截止", "已结束", "关闭", "暂停", "closed", "ended")
+DOMESTIC_KEYWORDS = ("中国内地", "国内", "大陆", "北京", "上海", "深圳", "广州", "杭州", "成都", "南京", "武汉")
+CLOSED_KEYWORDS = ("已截止", "已结束", "关闭", "暂停", "已下架", "停招", "closed", "ended")
 
 
 def load_dotenv(env_path: Path) -> None:
@@ -57,14 +59,33 @@ def pick_field(
 ) -> str:
     for name in candidates:
         if name in fields and fields[name] not in (None, "", []):
-            return extract_url(fields[name]) if as_url else extract_text(fields[name])
+            val = extract_url(fields[name]) if as_url else extract_text(fields[name])
+            if val:
+                return val
     return ""
 
 
-def md_escape(text: str) -> str:
+def extract_linked_record_ids(fields: Dict[str, Any], candidates: List[str]) -> List[str]:
+    for name in candidates:
+        raw = fields.get(name)
+        if isinstance(raw, list):
+            ids: List[str] = []
+            for item in raw:
+                if isinstance(item, dict) and isinstance(item.get("record_ids"), list):
+                    ids.extend(str(x) for x in item["record_ids"] if x)
+            if ids:
+                return ids
+    return []
+
+
+def md_escape(text: str, max_len: int = 0) -> str:
     if not text:
         return "-"
-    return text.replace("|", "\\|").replace("\r\n", " ").replace("\n", " ").strip()
+    cleaned = text.replace("|", "\\|").replace("\r\n", " ").replace("\n", " ").strip()
+    cleaned = re.sub(r"\s+", " ", cleaned)
+    if max_len and len(cleaned) > max_len:
+        cleaned = cleaned[: max_len - 1].rstrip() + "…"
+    return cleaned or "-"
 
 
 def slugify(text: str) -> str:
@@ -74,9 +95,14 @@ def slugify(text: str) -> str:
 
 def is_overseas(region: str, locations: str) -> bool:
     combined = f"{region} {locations}".lower()
-    if "国内" in combined and not any(k in combined for k in ("双申", "海外", "英国", "美国", "新加坡")):
+    has_overseas = any(k in combined for k in OVERSEAS_KEYWORDS)
+    has_domestic = any(k in combined for k in DOMESTIC_KEYWORDS)
+    if has_domestic and not has_overseas:
         return False
-    return any(k in combined for k in OVERSEAS_KEYWORDS)
+    if has_overseas and not has_domestic:
+        return True
+    # Dual-market (e.g. "中国内地、美国、新加坡") -> classify under domestic main table with dual label
+    return False
 
 
 def is_closed(status: str) -> bool:
@@ -101,20 +127,81 @@ def build_agency_url(site_url: str, slug: str) -> str:
     return f"{site_url.rstrip('/')}/agency/{slug}"
 
 
-def normalize_projects(
+def build_company_index(
     records: List[Dict[str, Any]], mapping: Dict[str, List[str]]
+) -> Tuple[Dict[str, Dict[str, Any]], Dict[str, Dict[str, Any]], List[Dict[str, Any]]]:
+    by_rec_id: Dict[str, Dict[str, Any]] = {}
+    by_name: Dict[str, Dict[str, Any]] = {}
+    all_companies: List[Dict[str, Any]] = []
+
+    for rec in records:
+        f = rec.get("fields") or {}
+        name = pick_field(f, mapping["company"])
+        if not name:
+            continue
+        rec_id = rec.get("record_id") or ""
+        slug = pick_field(f, mapping["slug"]) or slugify(name)
+        job_ids = extract_linked_record_ids(f, mapping.get("jobs_link", []))
+        info = {
+            "record_id": rec_id,
+            "company": name,
+            "slug": slug,
+            "industry": pick_field(f, mapping["industry"]) or "综合",
+            "hq": pick_field(f, mapping["hq"]) or "-",
+            "market": pick_field(f, mapping["market"]) or "",
+            "apply_url": pick_field(f, mapping["apply_url"], as_url=True),
+            "status": pick_field(f, mapping["status"]) or "",
+            "open_count": len(job_ids),
+            "updated_at": pick_field(f, mapping["updated_at"]) or "",
+        }
+        if rec_id:
+            by_rec_id[rec_id] = info
+        by_name[name] = info
+        all_companies.append(info)
+
+    return by_rec_id, by_name, all_companies
+
+
+def normalize_projects(
+    records: List[Dict[str, Any]],
+    mapping: Dict[str, List[str]],
+    comp_by_rec: Dict[str, Dict[str, Any]],
+    comp_by_name: Dict[str, Dict[str, Any]],
+    all_companies: List[Dict[str, Any]],
 ) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
+    seen_company_keys: set[str] = set()
+
     for rec in records:
         f = rec.get("fields") or {}
         company = pick_field(f, mapping["company"])
+        linked_comp_ids = extract_linked_record_ids(f, ["所属公司", "关联公司资料"])
+        comp_info = None
+        for cid in linked_comp_ids:
+            if cid in comp_by_rec:
+                comp_info = comp_by_rec[cid]
+                break
+        if not comp_info and company in comp_by_name:
+            comp_info = comp_by_name[company]
+
+        if not company and comp_info:
+            company = comp_info["company"]
         if not company:
             continue
-        region = pick_field(f, mapping["region"])
-        locations = pick_field(f, mapping["locations"])
-        slug = pick_field(f, mapping["slug"]) or slugify(company)
+
+        region = pick_field(f, mapping["region"]) or (comp_info["market"] if comp_info else "")
+        locations = pick_field(f, mapping["locations"]) or (comp_info["hq"] if comp_info else "-")
+        slug = (comp_info["slug"] if comp_info and comp_info["slug"] else "") or pick_field(f, mapping["slug"]) or slugify(company)
+        industry = (comp_info["industry"] if comp_info and comp_info["industry"] else "") or pick_field(f, mapping["industry"]) or "综合"
         status = pick_field(f, mapping["status"]) or "网申中"
-        apply_url = pick_field(f, mapping["apply_url"], as_url=True)
+        apply_url = pick_field(f, mapping["apply_url"], as_url=True) or (comp_info["apply_url"] if comp_info else "")
+
+        linked_job_ids = extract_linked_record_ids(f, mapping.get("jobs_link", []))
+        open_count = parse_int(pick_field(f, mapping["open_count"]))
+        if open_count == 0:
+            open_count = len(linked_job_ids) or (comp_info["open_count"] if comp_info else 0)
+
+        seen_company_keys.add(slug or company)
         items.append(
             {
                 "id": rec.get("record_id") or f"{company}-{slug}",
@@ -122,24 +209,56 @@ def normalize_projects(
                 "slug": slug,
                 "region": region or ("海外" if is_overseas(region, locations) else "国内"),
                 "is_overseas": is_overseas(region, locations),
-                "industry": pick_field(f, mapping["industry"]) or "综合",
-                "program_name": pick_field(f, mapping["program_name"]) or "2027届校招",
+                "industry": industry,
+                "program_name": pick_field(f, mapping["program_name"]) or "2027 届校招",
                 "locations": locations or "-",
                 "status": status,
                 "is_closed": is_closed(status),
-                "open_count": parse_int(pick_field(f, mapping["open_count"])),
+                "open_count": open_count,
                 "apply_url": apply_url,
                 "deadline": pick_field(f, mapping["deadline"]) or "招满即止",
                 "updated_at": pick_field(f, mapping["updated_at"]) or "",
                 "has_assessment": pick_field(f, mapping["has_assessment"]),
             }
         )
+
+    # Supplement with active companies that have live ATS open jobs (especially overseas ATS)
+    for comp in all_companies:
+        key = comp["slug"] or comp["company"]
+        if key in seen_company_keys:
+            continue
+        if comp["open_count"] <= 0 or not comp["apply_url"]:
+            continue
+        overseas_flag = is_overseas(comp["market"], comp["hq"])
+        items.append(
+            {
+                "id": comp["record_id"] or f"comp-{key}",
+                "company": comp["company"],
+                "slug": comp["slug"],
+                "region": comp["market"] or ("海外" if overseas_flag else "国内"),
+                "is_overseas": overseas_flag,
+                "industry": comp["industry"] or "综合",
+                "program_name": "2027 New Grad / 校招直投" if overseas_flag else "2027 届校招/实习官网直投",
+                "locations": comp["market"] or comp["hq"] or "-",
+                "status": "在招",
+                "is_closed": False,
+                "open_count": comp["open_count"],
+                "apply_url": comp["apply_url"],
+                "deadline": "Rolling / 招满即止",
+                "updated_at": comp["updated_at"],
+                "has_assessment": "",
+            }
+        )
+
     items.sort(key=lambda x: (x["is_closed"], -x["open_count"], x["company"]))
     return items
 
 
 def normalize_assessments(
-    records: List[Dict[str, Any]], mapping: Dict[str, List[str]]
+    records: List[Dict[str, Any]],
+    mapping: Dict[str, List[str]],
+    comp_by_rec: Dict[str, Dict[str, Any]],
+    comp_by_name: Dict[str, Dict[str, Any]],
 ) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     for rec in records:
@@ -147,15 +266,24 @@ def normalize_assessments(
         company = pick_field(f, mapping["company"])
         if not company:
             continue
-        slug = pick_field(f, mapping["slug"]) or slugify(company)
+        linked_comp_ids = extract_linked_record_ids(f, mapping.get("company_link", []))
+        comp_info = None
+        for cid in linked_comp_ids:
+            if cid in comp_by_rec:
+                comp_info = comp_by_rec[cid]
+                break
+        if not comp_info and company in comp_by_name:
+            comp_info = comp_by_name[company]
+
+        slug = (comp_info["slug"] if comp_info and comp_info["slug"] else "") or pick_field(f, mapping["slug"]) or slugify(company)
         items.append(
             {
                 "company": company,
                 "slug": slug,
-                "industry": pick_field(f, mapping["industry"]) or "综合",
-                "vendor": pick_field(f, mapping["vendor"]) or "待补充",
-                "format": pick_field(f, mapping["format"]) or "行测/专业笔试",
-                "duration": pick_field(f, mapping["duration"]) or "-",
+                "industry": pick_field(f, mapping["industry"]) or (comp_info["industry"] if comp_info else "综合"),
+                "vendor": pick_field(f, mapping["vendor"]) or "27届校招",
+                "format": pick_field(f, mapping["format"]) or "行测 / 专业笔试",
+                "duration": pick_field(f, mapping["duration"]) or "2027届",
                 "difficulty": pick_field(f, mapping["difficulty"]) or "-",
                 "has_pack": pick_field(f, mapping["has_pack"]),
             }
@@ -185,7 +313,7 @@ def normalize_agencies(
                 "summary": pick_field(f, mapping["summary"]) or "-",
             }
         )
-    items.sort(key=lambda x: (x["status"] == "正常运营", x["name"]))
+    items.sort(key=lambda x: ("停业" not in x["status"] and "预警" not in x["status"], x["name"]))
     return items
 
 
@@ -210,91 +338,6 @@ def get_demo_data() -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], List[Di
             "has_assessment": "是",
         },
         {
-            "id": "demo-jd",
-            "company": "京东",
-            "slug": "jd",
-            "region": "国内",
-            "is_overseas": False,
-            "industry": "互联网",
-            "program_name": "2027届校园招聘（TET/技术/产品）",
-            "locations": "北京 / 上海 / 深圳",
-            "status": "网申中",
-            "is_closed": False,
-            "open_count": 285,
-            "apply_url": "https://campus.jd.com/",
-            "deadline": "招满即止",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
-        {
-            "id": "demo-xiaomi",
-            "company": "小米",
-            "slug": "xiaomi",
-            "region": "国内",
-            "is_overseas": False,
-            "industry": "硬科技/新能源",
-            "program_name": "2027届未来星 & 校招",
-            "locations": "北京 / 武汉 / 南京 / 上海",
-            "status": "网申中",
-            "is_closed": False,
-            "open_count": 190,
-            "apply_url": "https://hr.xiaomi.com/campus",
-            "deadline": "招满即止",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
-        {
-            "id": "demo-boc",
-            "company": "中国银行",
-            "slug": "boc",
-            "region": "国内",
-            "is_overseas": False,
-            "industry": "银行金融",
-            "program_name": "2027届全球校园招聘",
-            "locations": "全国多地 / 港澳海外分行",
-            "status": "网申中",
-            "is_closed": False,
-            "open_count": 410,
-            "apply_url": "https://campus.chinahr.com/pages/2027-boc/",
-            "deadline": "以官网各分行通知为准",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
-        {
-            "id": "demo-citics",
-            "company": "中信证券",
-            "slug": "citics",
-            "region": "国内",
-            "is_overseas": False,
-            "industry": "银行金融",
-            "program_name": "2027届校园招聘",
-            "locations": "北京 / 上海 / 深圳 / 香港",
-            "status": "网申中",
-            "is_closed": False,
-            "open_count": 95,
-            "apply_url": "https://careers.citics.com/",
-            "deadline": "招满即止",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
-        {
-            "id": "demo-deloitte",
-            "company": "德勤中国",
-            "slug": "deloitte",
-            "region": "国内/双申",
-            "is_overseas": False,
-            "industry": "咨询/四大",
-            "program_name": "2027届校园招聘（审计/咨询/税务）",
-            "locations": "上海 / 北京 / 深圳 / 广州 / 香港",
-            "status": "网申中",
-            "is_closed": False,
-            "open_count": 150,
-            "apply_url": "https://deloitte.wintalent.cn/",
-            "deadline": "分批滚动",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
-        {
             "id": "demo-stripe",
             "company": "Stripe",
             "slug": "stripe",
@@ -311,105 +354,20 @@ def get_demo_data() -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], List[Di
             "updated_at": today,
             "has_assessment": "是",
         },
-        {
-            "id": "demo-gs",
-            "company": "Goldman Sachs",
-            "slug": "goldman-sachs",
-            "region": "海外（美/英/港/新）",
-            "is_overseas": True,
-            "industry": "海外投行",
-            "program_name": "2027 New Analyst Program",
-            "locations": "New York / London / Hong Kong / Singapore",
-            "status": "Open",
-            "is_closed": False,
-            "open_count": 68,
-            "apply_url": "https://www.goldmansachs.com/careers/students/",
-            "deadline": "Rolling",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
-        {
-            "id": "demo-databricks",
-            "company": "Databricks",
-            "slug": "databricks",
-            "region": "海外（北美/欧洲）",
-            "is_overseas": True,
-            "industry": "海外科技",
-            "program_name": "2027 University Grad - SWE / DS",
-            "locations": "Mountain View / Seattle / Amsterdam",
-            "status": "Open",
-            "is_closed": False,
-            "open_count": 35,
-            "apply_url": "https://www.databricks.com/company/careers/university-recruiting",
-            "deadline": "Rolling",
-            "updated_at": today,
-            "has_assessment": "是",
-        },
     ]
-
     assessments = [
         {
             "company": "美团",
             "slug": "meituan",
             "industry": "互联网",
-            "vendor": "牛客 / 北森",
-            "format": "技术岗：算法编程 + 选择；非技术岗：行测（言语/数推/资料）+ 性格",
-            "duration": "90–120 分钟",
-            "difficulty": "中高",
-            "has_pack": "已整理练习包",
-        },
-        {
-            "company": "京东",
-            "slug": "jd",
-            "industry": "互联网",
-            "vendor": "赛码 / 北森",
-            "format": "通用素质测评（图形/言语/资料）+ 岗位专业题",
-            "duration": "60–90 分钟",
-            "difficulty": "中等",
-            "has_pack": "已整理练习包",
-        },
-        {
-            "company": "中国银行",
-            "slug": "boc",
-            "industry": "银行金融",
-            "vendor": "ATA / 智鼎",
-            "format": "EPI 行测 + 英语托业风格 + 综合知识（金融/经济/时政）+ 性格",
-            "duration": "150 分钟",
-            "difficulty": "中高",
-            "has_pack": "已整理练习包",
-        },
-        {
-            "company": "德勤中国",
-            "slug": "deloitte",
-            "industry": "咨询/四大",
-            "vendor": "SHL / 智鼎 OT",
-            "format": "逻辑推理 + 数字推理 + 情景判断（SJT）+ 性格问卷",
-            "duration": "45–60 分钟",
-            "difficulty": "中等",
-            "has_pack": "已整理练习包",
-        },
-        {
-            "company": "Goldman Sachs",
-            "slug": "goldman-sachs",
-            "industry": "海外投行",
-            "vendor": "HireVue / HackerRank",
-            "format": "HireVue 录屏行为面；技术岗含 HackerRank 编程测试",
-            "duration": "30–120 分钟",
-            "difficulty": "高",
-            "has_pack": "已整理高频框架",
-        },
+            "vendor": "秋招/春招",
+            "format": "技术 / 产品 / 商业分析",
+            "duration": "2027届",
+            "difficulty": "已核验",
+            "has_pack": "已覆盖",
+        }
     ]
-
     agencies = [
-        {
-            "name": "UniCareer（职优你）",
-            "slug": "unicareer",
-            "focus": "留学生海内外金融/咨询/互联网",
-            "region": "北美 / 英国 / 国内",
-            "price_range": "¥20,000 – ¥60,000+（按套餐）",
-            "status": "正常运营",
-            "summary": "课程体系较全，签约前需逐条核对退费条款与导师匹配机制",
-        },
         {
             "name": "职业蛙（CareerFrog）",
             "slug": "careerfrog",
@@ -418,16 +376,7 @@ def get_demo_data() -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], List[Di
             "price_range": "历史公开套餐 ¥15,000 – ¥50,000",
             "status": "⚠️ 停业预警",
             "summary": "基于公开报道提示经营异常/停业风险，请勿向同名或关联渠道付款",
-        },
-        {
-            "name": "Offer先生",
-            "slug": "offer-xiansheng",
-            "focus": "国内校招 / 互联网 / 金融 / 快消",
-            "region": "国内为主",
-            "price_range": "¥12,000 – ¥38,000（按服务时长）",
-            "status": "正常运营",
-            "summary": "国内校招内容沉淀较多，建议明确 1v1 课时数与保底定义后再决策",
-        },
+        }
     ]
     return projects, assessments, agencies
 
@@ -454,12 +403,12 @@ def format_project_row(item: Dict[str, Any], site_url: str, assessment_slugs: se
 
     open_str = f"{item['open_count']}+" if item["open_count"] > 0 else "-"
     return (
-        f"| **{md_escape(item['company'])}** "
-        f"| {md_escape(item['industry'])} "
-        f"| {md_escape(item['program_name'])} "
-        f"| {md_escape(item['locations'])} "
+        f"| **{md_escape(item['company'], 28)}** "
+        f"| {md_escape(item['industry'], 20)} "
+        f"| {md_escape(item['program_name'], 32)} "
+        f"| {md_escape(item['locations'], 26)} "
         f"| {open_str} "
-        f"| {md_escape(item['status'])} "
+        f"| {md_escape(item['status'], 16)} "
         f"| {apply_cell} "
         f"| {guide_cell} |"
     )
@@ -482,15 +431,15 @@ def render_readme(
     total_openings = sum(p["open_count"] for p in open_projects)
     assessment_slugs = {a["slug"] for a in assessments}
 
-    domestic_preview = domestic[:30]
-    overseas_preview = overseas[:25]
+    domestic_preview = domestic[:35]
+    overseas_preview = overseas[:30]
     agency_preview = agencies[:15]
 
     lines: List[str] = [
         "# 2027 届国内外校招官网直投汇总（每日自动更新）｜职引 Zhiyin",
         "",
         f"![Last Updated](https://img.shields.io/badge/每日自动更新-{updated_date.replace('-', '--')}-2563EB?style=flat-square) "
-        f"![Active Projects](https://img.shields.io/badge/在招校招项目-{len(open_projects)}-10B981?style=flat-square) "
+        f"![Active Projects](https://img.shields.io/badge/在招校招企业-{len(open_projects)}-10B981?style=flat-square) "
         f"![Openings](https://img.shields.io/badge/实时直投岗位-{total_openings}%2B-F59E0B?style=flat-square) "
         f"![Assessments](https://img.shields.io/badge/笔试测评台账-{len(assessments)}家-6366F1?style=flat-square) "
         f"![Agencies](https://img.shields.io/badge/机构防坑测评-{len(agencies)}家-EF4444?style=flat-square)",
@@ -501,32 +450,37 @@ def render_readme(
         "",
         f"- 🌐 **职引官网（按城市/行业/岗位秒筛）**：{site_url}",
         f"- 📱 **微信小程序**：微信搜索 **`{miniprogram_name}`**（查 27 届校招日历、笔试高频题型、机构防坑评分）",
-        f"- 📋 **飞书只读公开库（支持在线筛选）**：{feishu_public_url}",
-        "- ⭐ **觉得有用请点右上角 `Star`**，或点击 `Watch -> Custom -> Releases` 追踪 27 届校招每日更新。",
-        "",
-        "---",
-        "",
-        "## 📑 目录导航",
-        "",
-        "- [🔥 今日 / 近期新开速递](#-今日--近期新开速递)",
-        f"- [🇨🇳 国内 27 届校招官网直投（精选 {len(domestic_preview)} / 共 {len(domestic)} 家）](#-国内-27-届校招官网直投) · [查看国内完整版 →](docs/domestic.md)",
-        f"- [🌍 海外英美港澳新 27 届 New Grad 直投（精选 {len(overseas_preview)} / 共 {len(overseas)} 家）](#-海外英美港澳新-27-届-new-grad-直投) · [查看海外完整版 →](docs/overseas.md)",
-        f"- [📝 大厂笔试测评备考索引（共 {len(assessments)} 家）](docs/assessments.md)",
-        f"- [🛡️ 求职机构客观防坑速查（共 {len(agencies)} 家）](#-求职机构客观防坑速查) · [查看完整测评表 →](docs/agencies.md)",
-        "",
-        "---",
-        "",
-        "## 🔥 今日 / 近期新开速递",
-        "",
     ]
+    if feishu_public_url and "your-org.feishu.cn" not in feishu_public_url:
+        lines.append(f"- 📋 **飞书只读公开库（支持在线筛选）**：{feishu_public_url}")
+    lines.extend(
+        [
+            "- ⭐ **觉得有用请点右上角 `Star`**，随时追踪 27 届校招每日更新。",
+            "",
+            "---",
+            "",
+            "## 📑 目录导航",
+            "",
+            "- [🔥 今日 / 近期新开速递](#-今日--近期新开速递)",
+            f"- [🇨🇳 国内 27 届校招官网直投（精选 {len(domestic_preview)} / 共 {len(domestic)} 家）](#-国内-27-届校招官网直投) · [查看国内完整版 →](docs/domestic.md)",
+            f"- [🌍 海外英美港澳新 27 届 New Grad 直投（精选 {len(overseas_preview)} / 共 {len(overseas)} 家）](#-海外英美港澳新-27-届-new-grad-直投) · [查看海外完整版 →](docs/overseas.md)",
+            f"- [📝 大厂笔试测评备考索引（共 {len(assessments)} 家）](docs/assessments.md)",
+            f"- [🛡️ 求职机构客观防坑速查（共 {len(agencies)} 家）](#-求职机构客观防坑速查) · [查看完整测评表 →](docs/agencies.md)",
+            "",
+            "---",
+            "",
+            "## 🔥 今日 / 近期新开速递",
+            "",
+        ]
+    )
 
     if new_projects:
-        lines.append(f"本次同步较上次新增 **{len(new_projects)}** 个校招项目：")
+        lines.append(f"本次同步较上次新增 **{len(new_projects)}** 个校招企业/项目（展示前 15 条）：")
         lines.append("")
         for p in new_projects[:15]:
             link = f"[官网直投]({p['apply_url']})" if p["apply_url"] else "见官网"
             lines.append(
-                f"- **{md_escape(p['company'])}**（{md_escape(p['region'])} · {md_escape(p['industry'])}）— {md_escape(p['program_name'])} | {link}"
+                f"- **{md_escape(p['company'], 28)}**（{md_escape(p['region'], 18)} · {md_escape(p['industry'], 18)}）— {md_escape(p['program_name'], 30)} | {link}"
             )
     else:
         lines.append(f"- 当前数据已同步至 **{updated_date}**（每日北京时间 `06:15` 自动巡检更新）。")
@@ -538,9 +492,9 @@ def render_readme(
             "",
             "## 🇨🇳 国内 27 届校招官网直投",
             "",
-            f"> 共收录 **{len(domestic)}** 家国内校招项目（本页展示前 {len(domestic_preview)} 条，完整列表见 [docs/domestic.md](docs/domestic.md)）。",
+            f"> 共收录 **{len(domestic)}** 家国内/双申校招项目（本页展示前 {len(domestic_preview)} 条，完整列表见 [docs/domestic.md](docs/domestic.md)）。",
             "",
-            "| 公司 | 行业 | 校招项目 | 地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |",
+            "| 公司 | 行业 | 校招项目 | 招聘市场/地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |",
             "| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |",
         ]
     )
@@ -554,9 +508,9 @@ def render_readme(
             "",
             "## 🌍 海外英美港澳新 27 届 New Grad 直投",
             "",
-            f"> 共收录 **{len(overseas)}** 家海外 ATS 直投项目（本页展示前 {len(overseas_preview)} 条，完整列表见 [docs/overseas.md](docs/overseas.md)）。",
+            f"> 共收录 **{len(overseas)}** 家海外 ATS 直投企业/项目（本页展示前 {len(overseas_preview)} 条，完整列表见 [docs/overseas.md](docs/overseas.md)）。",
             "",
-            "| 公司 | 行业 | 项目名称 | 地区/城市 | 在招数 | 状态 | 官方直投 | 职引档案 |",
+            "| 公司 | 行业 | 项目名称 | 覆盖市场/总部 | 在招数 | 状态 | 官方直投 | 职引档案 |",
             "| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |",
         ]
     )
@@ -572,7 +526,7 @@ def render_readme(
             "",
             f"> 共覆盖 **{len(agencies)}** 家海内外求职机构客观档案，含公开套餐参考与经营风险预警（完整列表见 [docs/agencies.md](docs/agencies.md)）。",
             "",
-            "| 机构名称 | 覆盖方向 | 服务区域 | 公开价格参考 | 经营状态 | 客观摘要 | 深度测评 |",
+            "| 机构名称 | 擅长方向 | 所在城市 | 公开价格参考 | 状态 | 客观摘要 | 深度测评 |",
             "| :--- | :--- | :--- | :--- | :---: | :--- | :---: |",
         ]
     )
@@ -580,12 +534,12 @@ def render_readme(
         ag_url = build_agency_url(site_url, ag["slug"])
         detail_cell = f"[查看测评]({ag_url})" if ag_url else "-"
         lines.append(
-            f"| **{md_escape(ag['name'])}** "
-            f"| {md_escape(ag['focus'])} "
-            f"| {md_escape(ag['region'])} "
-            f"| {md_escape(ag['price_range'])} "
-            f"| {md_escape(ag['status'])} "
-            f"| {md_escape(ag['summary'])} "
+            f"| **{md_escape(ag['name'], 26)}** "
+            f"| {md_escape(ag['focus'], 24)} "
+            f"| {md_escape(ag['region'], 16)} "
+            f"| {md_escape(ag['price_range'], 24)} "
+            f"| {md_escape(ag['status'], 16)} "
+            f"| {md_escape(ag['summary'], 48)} "
             f"| {detail_cell} |"
         )
 
@@ -620,7 +574,7 @@ def render_project_subpage(
         "",
         f"> {subtitle} · 更新日期：`{updated_date}` · [← 返回主页](../README.md) · [访问职引官网筛选]({site_url})",
         "",
-        "| 公司 | 行业 | 校招项目 | 地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |",
+        "| 公司 | 行业 | 校招项目 | 招聘市场/地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |",
         "| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |",
     ]
     for item in items:
@@ -642,19 +596,19 @@ def render_assessments_page(
         f"> 更新日期：`{updated_date}` · 共收录 **{len(assessments)}** 家企业测评台账 · [← 返回主页](../README.md)",
         f"> 完整分题型练习指南与高频题型说明，请前往 [职引官网]({site_url}) 或微信搜索小程序 **`{miniprogram_name}`**。",
         "",
-        "| 公司 | 行业 | 常见测评平台 | 笔试/测评形式 | 参考时长 | 参考难度 | 职引攻略页 |",
+        "| 公司 | 行业 | 招聘批次 | 覆盖方向/模块 | 届别 | 核验状态 | 职引攻略页 |",
         "| :--- | :--- | :--- | :--- | :---: | :---: | :---: |",
     ]
     for item in assessments:
         url = build_company_url(site_url, item["slug"])
         link = f"[查看攻略]({url})" if url else "-"
         lines.append(
-            f"| **{md_escape(item['company'])}** "
-            f"| {md_escape(item['industry'])} "
-            f"| {md_escape(item['vendor'])} "
-            f"| {md_escape(item['format'])} "
-            f"| {md_escape(item['duration'])} "
-            f"| {md_escape(item['difficulty'])} "
+            f"| **{md_escape(item['company'], 26)}** "
+            f"| {md_escape(item['industry'], 20)} "
+            f"| {md_escape(item['vendor'], 18)} "
+            f"| {md_escape(item['format'], 36)} "
+            f"| {md_escape(item['duration'], 12)} "
+            f"| {md_escape(item['difficulty'], 16)} "
             f"| {link} |"
         )
     lines.extend(
@@ -679,19 +633,19 @@ def render_agencies_page(
         "",
         f"> 更新日期：`{updated_date}` · 共收录 **{len(agencies)}** 家机构档案 · [← 返回主页](../README.md)",
         "",
-        "| 机构名称 | 覆盖方向 | 服务区域 | 公开价格参考 | 经营状态 | 客观摘要 | 深度测评 |",
+        "| 机构名称 | 擅长方向 | 所在城市 | 公开价格参考 | 状态 | 客观摘要 | 深度测评 |",
         "| :--- | :--- | :--- | :--- | :---: | :--- | :---: |",
     ]
     for ag in agencies:
         url = build_agency_url(site_url, ag["slug"])
         link = f"[深度测评]({url})" if url else "-"
         lines.append(
-            f"| **{md_escape(ag['name'])}** "
-            f"| {md_escape(ag['focus'])} "
-            f"| {md_escape(ag['region'])} "
-            f"| {md_escape(ag['price_range'])} "
-            f"| {md_escape(ag['status'])} "
-            f"| {md_escape(ag['summary'])} "
+            f"| **{md_escape(ag['name'], 26)}** "
+            f"| {md_escape(ag['focus'], 24)} "
+            f"| {md_escape(ag['region'], 16)} "
+            f"| {md_escape(ag['price_range'], 24)} "
+            f"| {md_escape(ag['status'], 16)} "
+            f"| {md_escape(ag['summary'], 56)} "
             f"| {link} |"
         )
     lines.extend(
@@ -742,23 +696,37 @@ def fetch_live_data(
     app_secret = os.getenv("FEISHU_APP_SECRET", "")
     app_token = os.getenv("FEISHU_APP_TOKEN", "")
     tbl_projects = os.getenv("FEISHU_TABLE_PROJECTS", "")
+    tbl_companies = os.getenv("FEISHU_TABLE_COMPANIES", "")
     tbl_assessments = os.getenv("FEISHU_TABLE_ASSESSMENTS", "")
     tbl_agencies = os.getenv("FEISHU_TABLE_AGENCIES", "")
 
     if not (app_id and app_secret and app_token and tbl_projects):
         raise RuntimeError(
-            "缺少必要的飞书环境变量（FEISHU_APP_ID / FEISHU_APP_SECRET / FEISHU_APP_TOKEN / FEISHU_TABLE_PROJECTS）。\n"
-            "提示：可先运行 `python scripts/sync_from_feishu.py --demo` 本地预览，或运行 `--inspect` 查看 Table ID。"
+            "缺少必要的飞书环境变量（FEISHU_APP_ID / FEISHU_APP_SECRET / FEISHU_APP_TOKEN / FEISHU_TABLE_PROJECTS）。"
         )
 
     client = FeishuBitableClient(app_id, app_secret)
+
+    comp_by_rec: Dict[str, Dict[str, Any]] = {}
+    comp_by_name: Dict[str, Dict[str, Any]] = {}
+    all_companies: List[Dict[str, Any]] = []
+    if tbl_companies:
+        comp_records = client.list_records(app_token, tbl_companies)
+        comp_by_rec, comp_by_name, all_companies = build_company_index(
+            comp_records, mapping["companies"]
+        )
+
     proj_records = client.list_records(app_token, tbl_projects)
-    projects = normalize_projects(proj_records, mapping["projects"])
+    projects = normalize_projects(
+        proj_records, mapping["projects"], comp_by_rec, comp_by_name, all_companies
+    )
 
     assessments: List[Dict[str, Any]] = []
     if tbl_assessments:
         ass_records = client.list_records(app_token, tbl_assessments)
-        assessments = normalize_assessments(ass_records, mapping["assessments"])
+        assessments = normalize_assessments(
+            ass_records, mapping["assessments"], comp_by_rec, comp_by_name
+        )
 
     agencies: List[Dict[str, Any]] = []
     if tbl_agencies:
@@ -784,14 +752,17 @@ def main() -> int:
     else:
         projects, assessments, agencies = fetch_live_data(mapping)
 
-    site_url = os.getenv("ZHIYIN_SITE_URL", "https://zhiyin.example.com")
-    miniprogram_name = os.getenv("ZHIYIN_MINIPROGRAM_NAME", "职引求职")
-    feishu_public_url = os.getenv("FEISHU_PUBLIC_DOC_URL", "https://your-org.feishu.cn/base/xxxxxxxx")
+    site_url = os.getenv("ZHIYIN_SITE_URL", "https://www.zhiyincareer.com/")
+    miniprogram_name = os.getenv("ZHIYIN_MINIPROGRAM_NAME", "职引AI")
+    feishu_public_url = os.getenv("FEISHU_PUBLIC_DOC_URL", "")
     updated_date = datetime.now(CN_TZ).strftime("%Y-%m-%d")
 
     prev = load_previous_snapshot()
     prev_ids = set(prev.get("project_ids") or [])
-    new_projects = [p for p in projects if p["id"] not in prev_ids] if prev_ids else projects[:5]
+    if prev.get("mode") == "live" and prev_ids:
+        new_projects = [p for p in projects if p["id"] not in prev_ids]
+    else:
+        new_projects = projects[:10]
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -817,7 +788,7 @@ def main() -> int:
     (DOCS_DIR / "domestic.md").write_text(
         render_project_subpage(
             title="🇨🇳 国内 27 届校招官网直投完整汇总",
-            subtitle=f"共收录 {len(domestic)} 家国内企业官网直投",
+            subtitle=f"共收录 {len(domestic)} 家国内/双申企业官网直投",
             items=domestic,
             site_url=site_url,
             assessment_slugs=assessment_slugs,
