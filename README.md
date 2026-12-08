@@ -8,6 +8,7 @@
 
 - 🌐 **职引官网（按城市/行业/岗位秒筛）**：https://www.zhiyincareer.com/
 - 📱 **微信小程序**：微信搜索 **`职引AI`**（查 27 届校招日历、笔试高频题型、机构防坑评分）
+- 📋 **飞书只读公开库（支持在线筛选）**：https://vcn9yh67n0nf.feishu.cn/base/DXn7bKTixaJ8pdsutYbc8NlinUc
 - ⭐ **觉得有用请点右上角 `Star`**，随时追踪 27 届校招每日更新。
 
 ---
