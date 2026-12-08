@@ -24,18 +24,7 @@
 
 ## 🔥 今日 / 近期新开速递
 
-本次同步较上次新增 **10** 个校招企业/项目（展示前 15 条）：
-
-- **博世**（英国 · 工业与汽车技术）— 博世英国 2027 本科实习年项目 | [官网直投](https://jobs.smartrecruiters.com/BoschGroup/744000159368889)
-- **AbbVie**（美国 · 生物制药）— 2027 New Grad / 校招直投 | [官网直投](https://careers.smartrecruiters.com/AbbVie)
-- **中国兵器工业集团**（中国大陆 · 航空航天/军工/电子信息）— 2027 届校招/实习官网直投 | [官网直投](https://norincogroupzhaopin.zhiye.com/campus/jobs?queryId=6d642f30-e999-40e2-9040-41b30fa73e6c)
-- **库洛游戏**（中国大陆 · 游戏/互动娱乐）— 2027 届校招/实习官网直投 | [官网直投](https://www.kurogames.com/join)
-- **翰森制药**（中国大陆 · 医药/生物科技）— 2027 届校招/实习官网直投 | [官网直投](https://hspharm.zhiye.com/)
-- **药明康德**（中国大陆 · 医药/生物科技）— 2027 届校招/实习官网直投 | [官网直投](https://wuxiapptec.zhiye.com/campus/jobs)
-- **元气森林**（中国大陆 · 快消/食品饮料）— 2027 届校招/实习官网直投 | [官网直投](https://k11pnjpvz1.jobs.feishu.cn/index/)
-- **上海医药**（中国大陆 · 医药/生物科技）— 2027 届校招/实习官网直投 | [官网直投](https://sph.zhiye.com/)
-- **中国交建**（中国大陆 · 建筑/工程/轨道交通）— 2027 届校招/实习官网直投 | [官网直投](https://ccccltd.zhiye.com/campus)
-- **中国太平**（中国大陆 · 保险/综合金融）— 2027 届校招/实习官网直投 | [官网直投](https://cntaiping.zhiye.com/)
+- 当前数据已同步至 **2026-12-08**（每日北京时间 `06:15` 自动巡检更新）。
 
 ---
 
