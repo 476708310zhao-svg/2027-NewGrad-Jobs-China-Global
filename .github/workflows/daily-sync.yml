@@ -30,10 +30,15 @@ jobs:
           FEISHU_TABLE_COMPANIES: ${{ secrets.FEISHU_TABLE_COMPANIES }}
           FEISHU_TABLE_ASSESSMENTS: ${{ secrets.FEISHU_TABLE_ASSESSMENTS }}
           FEISHU_TABLE_AGENCIES: ${{ secrets.FEISHU_TABLE_AGENCIES }}
+          FEISHU_PUBLIC_APP_TOKEN: ${{ secrets.FEISHU_PUBLIC_APP_TOKEN }}
           ZHIYIN_SITE_URL: ${{ vars.ZHIYIN_SITE_URL }}
           ZHIYIN_MINIPROGRAM_NAME: ${{ vars.ZHIYIN_MINIPROGRAM_NAME }}
           FEISHU_PUBLIC_DOC_URL: ${{ vars.FEISHU_PUBLIC_DOC_URL }}
-        run: python scripts/sync_from_feishu.py
+        run: |
+          python scripts/sync_from_feishu.py
+          if [ -n "$FEISHU_PUBLIC_APP_TOKEN" ]; then
+            python scripts/sync_public_feishu.py
+          fi
 
       - name: Commit and push if updated
         run: |
