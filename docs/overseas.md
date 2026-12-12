@@ -1,26 +1,26 @@
 # 🌍 海外英美港澳新 27 届 New Grad 官网直投完整汇总
 
-> 共收录 51 家海外 ATS 官网直投 · 更新日期：`2026-12-11` · [← 返回主页](../README.md) · [访问职引官网筛选](https://www.zhiyincareer.com/)
+> 共收录 51 家海外 ATS 官网直投 · 更新日期：`2026-12-12` · [← 返回主页](../README.md) · [访问职引官网筛选](https://www.zhiyincareer.com/)
 
 | 公司 | 行业 | 校招项目 | 招聘市场/地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **博世** | 工业与汽车技术 | 博世英国 2027 本科实习年项目 | 英国 | 266+ | 官网有在招岗位 | [官网直投](https://jobs.smartrecruiters.com/BoschGroup/744000159368889) | [笔试/公司页](https://www.zhiyincareer.com/company/bosch) |
-| **AbbVie** | 生物制药 | 2027 New Grad / 校招直投 | 美国 | 52+ | 在招 | [官网直投](https://careers.smartrecruiters.com/AbbVie) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-abbvie) |
-| **Eurofins** | 综合 | 2027 New Grad / 校招直投 | 美国 | 29+ | 在招 | [官网直投](https://careers.smartrecruiters.com/Eurofins) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-eurofins) |
+| **博世** | 工业与汽车技术 | 博世英国 2027 本科实习年项目 | 英国 | 276+ | 官网有在招岗位 | [官网直投](https://jobs.smartrecruiters.com/BoschGroup/744000159368889) | [笔试/公司页](https://www.zhiyincareer.com/company/bosch) |
+| **AbbVie** | 生物制药 | 2027 New Grad / 校招直投 | 美国 | 54+ | 在招 | [官网直投](https://careers.smartrecruiters.com/AbbVie) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-abbvie) |
+| **Eurofins** | 综合 | 2027 New Grad / 校招直投 | 美国 | 31+ | 在招 | [官网直投](https://careers.smartrecruiters.com/Eurofins) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-eurofins) |
 | **PA Consulting** | 管理与科技咨询 | 2027 New Grad / 校招直投 | 英国 | 19+ | 在招 | [官网直投](https://www.paconsulting.com/careers/early-careers/uk-graduate-programmes) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-pa-consulting) |
 | **ServiceNow** | 企业软件 | 2027 New Grad / 校招直投 | 美国 | 19+ | 在招 | [官网直投](https://careers.smartrecruiters.com/ServiceNow) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-servicenow) |
 | **Avery Dennison** | 综合 | 2027 New Grad / 校招直投 | 美国 | 17+ | 在招 | [官网直投](https://www.averydennison.com/en/home/careers/search-jobs.html) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-avery-dennison) |
+| **SGS** | 综合 | 2027 New Grad / 校招直投 | 美国 | 17+ | 在招 | [官网直投](https://www.sgs.com/en-us/our-company/careers-at-sgs) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-sgs) |
 | **AECOM** | 工程与基础设施咨询 | AECOM 2027 届校园招聘 | 英国 | 15+ | 官网有在招岗位 | [官网直投](https://careers.smartrecruiters.com/AECOM2) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-aecom2) |
 | **NBCUniversal** | 媒体与娱乐 | NBCUniversal 2027 届校园招聘 | 英国 | 15+ | 官网有在招岗位 | [官网直投](https://careers.smartrecruiters.com/NBCUniversal3) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-nbcuniversal3) |
-| **SGS** | 综合 | 2027 New Grad / 校招直投 | 美国 | 15+ | 在招 | [官网直投](https://www.sgs.com/en-us/our-company/careers-at-sgs) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-sgs) |
 | **罗兰贝格** | 会计/审计/咨询 | 罗兰贝格 2027 届校园招聘 | 英国 | 15+ | 官网有在招岗位 | [官网直投](https://www.rolandberger.com/zh/Join/Join-Us/Overview/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9fltghq) |
 | **SHEIN** | 时尚电商 | 2027 New Grad / 校招直投 | 美国 | 14+ | 在招 | [官网直投](https://careers.shein.cn/All-Jobs?jobTypeId=CAMPUS) | [笔试/公司页](https://www.zhiyincareer.com/company/shein-us) |
 | **安进** | 医药/生物科技 | 2027 New Grad / 校招直投 | 美国 | 13+ | 在招 | [官网直投](https://www.amgen.cn/cn/career.html) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n89lyv) |
+| **Affirm** | 综合 | 2027 New Grad / 校招直投 | 美国 | 12+ | 在招 | [官网直投](https://www.affirm.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-affirm) |
 | **Turner & Townsend** | 综合 | 2027 New Grad / 校招直投 | 美国 | 12+ | 在招 | [官网直投](https://www.turnerandtownsend.com/join-us/) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-turner-townsend) |
+| **瑞萨电子** | 半导体 | 2027 New Grad / 校招直投 | 美国 | 12+ | 在招 | [官网直投](https://careers.smartrecruiters.com/RenesasElectronics) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-renesaselectronics) |
 | **英伟达** | 半导体与计算 | 2027 New Grad / 校招直投 | 全球招聘入口 | 12+ | 在招 | [官网直投](https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/) | [笔试/公司页](https://www.zhiyincareer.com/company/nvidia) |
-| **Affirm** | 综合 | 2027 New Grad / 校招直投 | 美国 | 11+ | 在招 | [官网直投](https://www.affirm.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-affirm) |
 | **罗克韦尔自动化** | 工业/机械/电气设备 | 2027 New Grad / 校招直投 | 美国 | 11+ | 在招 | [官网直投](https://www.rockwellautomation.com.cn/careers.html) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bryv) |
-| **瑞萨电子** | 半导体 | 2027 New Grad / 校招直投 | 美国 | 10+ | 在招 | [官网直投](https://careers.smartrecruiters.com/RenesasElectronics) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-renesaselectronics) |
 | **Cloudflare** | 云网络与网络安全 | 2027 New Grad / 校招直投 | 美国、英国 | 9+ | 在招 | [官网直投](https://www.cloudflare.com/careers/jobs/?department=Early+Talent) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-cloudflare) |
 | **西部数据** | 数据存储 | 2027 New Grad / 校招直投 | 美国 | 9+ | 在招 | [官网直投](https://careers.smartrecruiters.com/WesternDigital) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-westerndigital) |
 | **Ramp** | 综合 | 2027 New Grad / 校招直投 | 美国 | 8+ | 在招 | [官网直投](https://ramp.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-ramp) |
