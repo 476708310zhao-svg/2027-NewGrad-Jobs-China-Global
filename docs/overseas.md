@@ -1,6 +1,6 @@
 # 🌍 海外英美港澳新 27 届 New Grad 官网直投完整汇总
 
-> 共收录 53 家海外 ATS 官网直投 · 更新日期：`2026-12-19` · [← 返回主页](../README.md) · [访问职引官网筛选](https://www.zhiyincareer.com/)
+> 共收录 53 家海外 ATS 官网直投 · 更新日期：`2026-12-20` · [← 返回主页](../README.md) · [访问职引官网筛选](https://www.zhiyincareer.com/)
 
 | 公司 | 行业 | 校招项目 | 招聘市场/地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -21,9 +21,9 @@
 | **安进** | 医药/生物科技 | 2027 New Grad / 校招直投 | 美国 | 13+ | 在招 | [官网直投](https://www.amgen.cn/cn/career.html) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n89lyv) |
 | **Affirm** | 综合 | 2027 New Grad / 校招直投 | 美国 | 12+ | 在招 | [官网直投](https://www.affirm.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-affirm) |
 | **英伟达** | 半导体与计算 | 2027 New Grad / 校招直投 | 全球招聘入口 | 12+ | 在招 | [官网直投](https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/) | [笔试/公司页](https://www.zhiyincareer.com/company/nvidia) |
+| **Cloudflare** | 云网络与网络安全 | 2027 New Grad / 校招直投 | 美国、英国 | 11+ | 在招 | [官网直投](https://www.cloudflare.com/careers/jobs/?department=Early+Talent) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-cloudflare) |
+| **Ramp** | 综合 | 2027 New Grad / 校招直投 | 美国 | 11+ | 在招 | [官网直投](https://ramp.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-ramp) |
 | **罗克韦尔自动化** | 工业/机械/电气设备 | 2027 New Grad / 校招直投 | 美国 | 11+ | 在招 | [官网直投](https://www.rockwellautomation.com.cn/careers.html) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bryv) |
-| **Cloudflare** | 云网络与网络安全 | 2027 New Grad / 校招直投 | 美国、英国 | 9+ | 在招 | [官网直投](https://www.cloudflare.com/careers/jobs/?department=Early+Talent) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-cloudflare) |
-| **Ramp** | 综合 | 2027 New Grad / 校招直投 | 美国 | 9+ | 在招 | [官网直投](https://ramp.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-ramp) |
 | **Notion** | 综合 | 2027 New Grad / 校招直投 | 美国 | 8+ | 在招 | [官网直投](https://www.notion.com/careers) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-notion) |
 | **勃林格殷格翰** | 医药/生物科技 | 2027 New Grad / 校招直投 | 美国, 英国 | 7+ | 在招 | [官网直投](https://jobs.boehringer-ingelheim.com/search) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flry53) |
 | **UPS** | 物流/供应链/交通/酒店 | 2027 New Grad / 校招直投 | 美国 | 6+ | 在招 | [官网直投](https://www.jobs-ups.com/apac/zh/hourly-roles) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8ayyj) |
