@@ -1,6 +1,6 @@
 # 2027 届国内外校招官网直投汇总（每日自动更新）｜职引 Zhiyin
 
-![Last Updated](https://img.shields.io/badge/每日自动更新-2026--12--20-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-326-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4360%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
+![Last Updated](https://img.shields.io/badge/每日自动更新-2026--12--21-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-326-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4361%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
 
 > **告别过期死链与二手焦虑营销。** 本仓库由 **职引（Zhiyin）** 自动化巡检底座每日同步飞书《27 届企业资料库》，聚焦 **国内大厂 + 英美港澳新海外双申官网直投**，同步附带 **笔试测评索引** 与 **求职机构客观测评**。
 
@@ -25,7 +25,7 @@
 
 ## 🔥 今日 / 近期新开速递
 
-- 当前数据已同步至 **2026-12-20**（每日北京时间 `06:15` 自动巡检更新）。
+- 当前数据已同步至 **2026-12-21**（每日北京时间 `06:15` 自动巡检更新）。
 
 ---
 
@@ -81,7 +81,7 @@
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **博世** | 工业与汽车技术 | 博世英国 2027 本科实习年项目 | 英国 | 378+ | 官网有在招岗位 | [官网直投](https://jobs.smartrecruiters.com/BoschGroup/744000159368889) | [笔试/公司页](https://www.zhiyincareer.com/company/bosch) |
 | **Eurofins** | 综合 | 2027 New Grad / 校招直投 | 美国 | 67+ | 在招 | [官网直投](https://careers.smartrecruiters.com/Eurofins) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-eurofins) |
-| **AbbVie** | 生物制药 | 2027 New Grad / 校招直投 | 美国 | 63+ | 在招 | [官网直投](https://careers.smartrecruiters.com/AbbVie) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-abbvie) |
+| **AbbVie** | 生物制药 | 2027 New Grad / 校招直投 | 美国 | 64+ | 在招 | [官网直投](https://careers.smartrecruiters.com/AbbVie) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-abbvie) |
 | **SGS** | 综合 | 2027 New Grad / 校招直投 | 美国 | 23+ | 在招 | [官网直投](https://www.sgs.com/en-us/our-company/careers-at-sgs) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-sgs) |
 | **Avery Dennison** | 综合 | 2027 New Grad / 校招直投 | 美国 | 22+ | 在招 | [官网直投](https://www.averydennison.com/en/home/careers/search-jobs.html) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-avery-dennison) |
 | **PA Consulting** | 管理与科技咨询 | 2027 New Grad / 校招直投 | 英国 | 20+ | 在招 | [官网直投](https://www.paconsulting.com/careers/early-careers/uk-graduate-programmes) | [公司档案](https://www.zhiyincareer.com/company/zy-careers-pa-consulting) |
