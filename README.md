@@ -1,6 +1,6 @@
 # 2027 届国内外校招官网直投汇总（每日自动更新）｜职引 Zhiyin
 
-![Last Updated](https://img.shields.io/badge/每日自动更新-2026--12--26-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-327-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4496%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
+![Last Updated](https://img.shields.io/badge/每日自动更新-2026--12--27-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-327-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4496%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
 
 > **告别过期死链与二手焦虑营销。** 本仓库由 **职引（Zhiyin）** 自动化巡检底座每日同步飞书《27 届企业资料库》，聚焦 **国内大厂 + 英美港澳新海外双申官网直投**，同步附带 **笔试测评索引** 与 **求职机构客观测评**。
 
@@ -25,7 +25,7 @@
 
 ## 🔥 今日 / 近期新开速递
 
-- 当前数据已同步至 **2026-12-26**（每日北京时间 `06:15` 自动巡检更新）。
+- 当前数据已同步至 **2026-12-27**（每日北京时间 `06:15` 自动巡检更新）。
 
 ---
 
