@@ -1,6 +1,6 @@
 # 2027 届国内外校招官网直投汇总（每日自动更新）｜职引 Zhiyin
 
-![Last Updated](https://img.shields.io/badge/每日自动更新-2026--12--27-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-327-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4496%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
+![Last Updated](https://img.shields.io/badge/每日自动更新-2026--12--28-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-327-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4497%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
 
 > **告别过期死链与二手焦虑营销。** 本仓库由 **职引（Zhiyin）** 自动化巡检底座每日同步飞书《27 届企业资料库》，聚焦 **国内大厂 + 英美港澳新海外双申官网直投**，同步附带 **笔试测评索引** 与 **求职机构客观测评**。
 
@@ -25,7 +25,7 @@
 
 ## 🔥 今日 / 近期新开速递
 
-- 当前数据已同步至 **2026-12-27**（每日北京时间 `06:15` 自动巡检更新）。
+- 当前数据已同步至 **2026-12-28**（每日北京时间 `06:15` 自动巡检更新）。
 
 ---
 
@@ -45,9 +45,9 @@
 | **元气森林** | 快消/食品饮料 | 2027 届校招/实习官网直投 | 中国大陆 | 39+ | 在招 | [官网直投](https://k11pnjpvz1.jobs.feishu.cn/index/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flu8rc) |
 | **齐鲁制药** | 医药/生物科技 | 2027 届校招/实习官网直投 | 中国大陆 | 38+ | 在招 | [官网直投](https://www.qilu-pharma.com/join/2.html) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flslll) |
 | **越疆科技** | 具身智能/协作机器人 | 2027 届校招/实习官网直投 | 中国大陆 | 37+ | 在招 | [官网直投](https://dobot.zhiye.com) | [公司档案](https://www.zhiyincareer.com/company/dobot) |
+| **上海医药** | 医药/生物科技 | 2027 届校招/实习官网直投 | 中国大陆 | 35+ | 在招 | [官网直投](https://sph.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flrd3f) |
 | **中国交建** | 建筑/工程/轨道交通 | 2027 届校招/实习官网直投 | 中国大陆 | 35+ | 在招 | [官网直投](https://ccccltd.zhiye.com/campus) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n89gdd) |
 | **卓胜微** | 半导体/芯片/设备 | 2027 届校招/实习官网直投 | 中国大陆 | 35+ | 在招 | [官网直投](https://maxscend.zhiye.com/campus/jobs) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97siobl) |
-| **上海医药** | 医药/生物科技 | 2027 届校招/实习官网直投 | 中国大陆 | 34+ | 在招 | [官网直投](https://sph.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flrd3f) |
 | **中国兵器工业集团** | 航空航天/军工/电子信息 | 2027 届校招/实习官网直投 | 中国大陆 | 34+ | 在招 | [官网直投](https://norincogroupzhaopin.zhiye.com/campus/jobs?queryId=6d642f30-e999-40e2-9040-41b30fa73e6c) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8aqis) |
 | **中国人保** | 保险/综合金融 | 2027 届校招/实习官网直投 | 中国大陆 | 33+ | 在招 | [官网直投](https://picc.zhiye.com/xiaoyuan) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flutoy) |
 | **康冠科技** | 智能硬件/显示制造 | 2027 届校招/实习官网直投 | 中国大陆 | 33+ | 在招 | [官网直投](https://careerktc.zhiye.com/campus/jobs) | [公司档案](https://www.zhiyincareer.com/company/ktc) |
