@@ -1,16 +1,16 @@
 # 🇨🇳 国内 27 届校招官网直投完整汇总
 
-> 共收录 274 家国内/双申企业官网直投 · 更新日期：`2026-12-29` · [← 返回主页](../README.md) · [访问职引官网筛选](https://www.zhiyincareer.com/)
+> 共收录 274 家国内/双申企业官网直投 · 更新日期：`2026-12-30` · [← 返回主页](../README.md) · [访问职引官网筛选](https://www.zhiyincareer.com/)
 
 | 公司 | 行业 | 校招项目 | 招聘市场/地点 | 在招数 | 状态 | 官方直投 | 职引攻略 |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **金山云** | 企业软件/云计算/信息安全 | 2027 届校招/实习官网直投 | 中国大陆 | 72+ | 在招 | [官网直投](https://jssoft.zhiye.com/campus/jobs) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sgpwd) |
 | **大陆集团** | 轮胎及工业产品 | 2027 届校招/实习官网直投 | 中国内地、美国 | 58+ | 在招 | [官网直投](https://jobs.continental.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/continental) |
-| **库洛游戏** | 游戏/互动娱乐 | 2027 届校招/实习官网直投 | 中国大陆 | 53+ | 在招 | [官网直投](https://www.kurogames.com/join) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sguuk) |
+| **库洛游戏** | 游戏/互动娱乐 | 2027 届校招/实习官网直投 | 中国大陆 | 54+ | 在招 | [官网直投](https://www.kurogames.com/join) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sguuk) |
 | **药明康德** | 医药/生物科技 | 2027 届校招/实习官网直投 | 中国大陆 | 49+ | 在招 | [官网直投](https://wuxiapptec.zhiye.com/campus/jobs) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flu8ng) |
 | **中核集团** | 能源/电力/公用事业 | 2027 届校招/实习官网直投 | 中国大陆 | 44+ | 在招 | [官网直投](https://cnnc.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n88bdv) |
 | **翰森制药** | 医药/生物科技 | 2027 届校招/实习官网直投 | 中国大陆 | 43+ | 在招 | [官网直投](https://hspharm.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flrc9s) |
-| **中国太平** | 保险/综合金融 | 2027 届校招/实习官网直投 | 中国大陆 | 40+ | 在招 | [官网直投](https://cntaiping.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flut53) |
+| **中国太平** | 保险/综合金融 | 2027 届校招/实习官网直投 | 中国大陆 | 41+ | 在招 | [官网直投](https://cntaiping.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flut53) |
 | **元气森林** | 快消/食品饮料 | 2027 届校招/实习官网直投 | 中国大陆 | 39+ | 在招 | [官网直投](https://k11pnjpvz1.jobs.feishu.cn/index/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flu8rc) |
 | **齐鲁制药** | 医药/生物科技 | 2027 届校招/实习官网直投 | 中国大陆 | 38+ | 在招 | [官网直投](https://www.qilu-pharma.com/join/2.html) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flslll) |
 | **越疆科技** | 具身智能/协作机器人 | 2027 届校招/实习官网直投 | 中国大陆 | 37+ | 在招 | [官网直投](https://dobot.zhiye.com) | [公司档案](https://www.zhiyincareer.com/company/dobot) |
@@ -23,6 +23,7 @@
 | **长安汽车** | 汽车/汽车科技 | 2027 届校招/实习官网直投 | 中国大陆 | 33+ | 在招 | [官网直投](https://changan.zhiye.com/campus/jobs) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sfyvp) |
 | **长江存储** | 半导体/芯片/设备 | 2027 届校招/实习官网直投 | 中国大陆 | 33+ | 在招 | [官网直投](https://ymtc.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sfqy5) |
 | **石头科技** | 消费电子/智能硬件 | 2027 届校招/实习官网直投 | 中国大陆 | 32+ | 在招 | [官网直投](https://roborock.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sgxnn) |
+| **先导智能** | 新能源/智能装备 | 2027 届校招/实习官网直投 | 中国大陆 | 31+ | 在招 | [官网直投](https://leadchina.zhiye.com/campus/jobs) | [公司档案](https://www.zhiyincareer.com/company/lead-intelligent-equipment) |
 | **新和成** | 化工/新材料 | 2027 届校招/实习官网直投 | 中国大陆 | 31+ | 在招 | [官网直投](https://xinhecheng1.zhiye.com/intern/jobs) | [公司档案](https://www.zhiyincareer.com/company/nhu) |
 | **明阳智能** | 新能源/电池/光伏 | 2027 届校招/实习官网直投 | 中国大陆 | 31+ | 在招 | [官网直投](https://mywind.zhiye.com/campus) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sigue) |
 | **潍柴动力** | 工业/机械/电气设备 | 2027 届校招/实习官网直投 | 中国大陆 | 31+ | 在招 | [官网直投](https://weichai.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8akck) |
@@ -31,7 +32,6 @@
 | **中国银河证券** | 证券/投资银行 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://chinastock.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flr6ij) |
 | **中国长城资产** | 保险/综合金融 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://gwamcc.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flqqmg) |
 | **中海地产** | 地产/商业运营/物业 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://coli688.zhiye.com/campus) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n89scx) |
-| **先导智能** | 新能源/智能装备 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://leadchina.zhiye.com/campus/jobs) | [公司档案](https://www.zhiyincareer.com/company/lead-intelligent-equipment) |
 | **奇瑞汽车** | 汽车/汽车科技 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://chery.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sfiav) |
 | **普渡科技** | 具身智能/服务机器人 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://pudutech.zhiye.com) | [公司档案](https://www.zhiyincareer.com/company/pudu-robotics) |
 | **泰康保险** | 保险/综合金融 | 2027 届校招/实习官网直投 | 中国大陆 | 30+ | 在招 | [官网直投](https://jobtaikang.zhiye.com/campuslist) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flsm5q) |
@@ -72,6 +72,7 @@
 | **新华保险** | 保险/综合金融 | 2027 届校招/实习官网直投 | 中国大陆 | 17+ | 在招 | [官网直投](https://nci.zhiye.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flqr40) |
 | **金山办公** | 办公软件 | 2027 届校招/实习官网直投 | 中国大陆 | 17+ | 在招 | [官网直投](https://join.wps.cn/campus-recruitment/wps/41436?sourceToken=8379ee777457c4d22fc65d4439f660b3#/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28ne0gg0w8l) |
 | **尼尔森IQ** | 会计/审计/咨询 | 2027 届校招/实习官网直投 | 中国大陆, 美国, 英国 | 16+ | 在招 | [官网直投](https://nielseniq.cn/global/zh/careers/early-career-opportunities-7/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flrreq) |
+| **希尔顿** | 物流/供应链/交通/酒店 | 2027 届校招/实习官网直投 | 中国大陆 | 16+ | 在招 | [官网直投](https://hilton.zhiye.com/jobs?2=%5B%7B%22id%22%3A%223%22%2C%22label%22%3A%22%E8%81%8C%E4%B8%9A%E6%97%A9%E6%9C%9F%E7%94%9F%E6%B6%AF%22%7D%5D&memory=%7B%22ClassificationTwo%22%3A%5B%223%22%5D%2C%22Category%22%3A%5B%221%22%2C%222%22%5D%7D&silence=1) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bj8j) |
 | **渣打银行** | 银行 | 2027 届校招/实习官网直投 | 中国大陆, 中国香港, 美国, 香港 | 16+ | 在招 | [官网直投](https://jobs.standardchartered.com/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flswvj) |
 | **温氏股份** | 快消/食品饮料 | 2027 届校招/实习官网直投 | 中国大陆 | 16+ | 在招 | [官网直投](https://app.mokahr.com/campus-recruitment/wens/92366) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9flrrof) |
 | **贝泰妮** | 美妆/个护/日化 | 2027 届校招/实习官网直投 | 中国大陆 | 16+ | 在招 | [官网直投](https://app.mokahr.com/campus-recruitment/botanee/95426) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9fltglg) |
@@ -107,7 +108,6 @@
 | **字节跳动** | 互联网 | 字节跳动 2027 届校园招聘 | 中国大陆 | 15+ | 官网有在招岗位 | [官网直投](https://jobs.bytedance.com/campus) | [笔试/公司页](https://www.zhiyincareer.com/company/bytedance) |
 | **小鹏汽车** | 汽车/汽车科技 | 小鹏汽车 2027 届校园招聘 | 中国大陆 | 15+ | 官网有在招岗位 | [官网直投](https://xiaopeng.jobs.feishu.cn/campus/position/list) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sid7u) |
 | **巨人网络** | 游戏/互动娱乐 | 2027 届校招/实习官网直投 | 中国大陆 | 15+ | 在招 | [官网直投](https://app.mokahr.com/campus-recruitment/ztgame/92438) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97setfg) |
-| **希尔顿** | 物流/供应链/交通/酒店 | 2027 届校招/实习官网直投 | 中国大陆 | 15+ | 在招 | [官网直投](https://hilton.zhiye.com/jobs?2=%5B%7B%22id%22%3A%223%22%2C%22label%22%3A%22%E8%81%8C%E4%B8%9A%E6%97%A9%E6%9C%9F%E7%94%9F%E6%B6%AF%22%7D%5D&memory=%7B%22ClassificationTwo%22%3A%5B%223%22%5D%2C%22Category%22%3A%5B%221%22%2C%222%22%5D%7D&silence=1) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n8bj8j) |
 | **影石创新** | 消费电子/智能硬件 | 影石创新 2027 届校园招聘 | 中国大陆 | 15+ | 官网有在招岗位 | [官网直投](https://arashivision.jobs.feishu.cn/campus/) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sfwmd) |
 | **徐工集团** | 工业/机械/电气设备 | 徐工集团 2027 届校园招聘 | 中国大陆 | 15+ | 官网有在招岗位 | [官网直投](https://app.mokahr.com/campus-recruitment/xcmg/148091?locale=zh-CN) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw9n87vm1) |
 | **德赛西威** | 汽车/汽车科技 | 德赛西威 2027 届校园招聘 | 中国大陆 | 15+ | 官网有在招岗位 | [官网直投](https://yesv-desaysv.jobs.feishu.cn/campus) | [笔试/公司页](https://www.zhiyincareer.com/company/zy-reczz28pw97sgsku) |
