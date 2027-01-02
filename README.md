@@ -1,6 +1,6 @@
 # 2027 届国内外校招官网直投汇总（每日自动更新）｜职引 Zhiyin
 
-![Last Updated](https://img.shields.io/badge/每日自动更新-2027--01--01-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-328-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4567%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
+![Last Updated](https://img.shields.io/badge/每日自动更新-2027--01--02-2563EB?style=flat-square) ![Active Projects](https://img.shields.io/badge/在招校招企业-328-10B981?style=flat-square) ![Openings](https://img.shields.io/badge/实时直投岗位-4567%2B-F59E0B?style=flat-square) ![Assessments](https://img.shields.io/badge/笔试测评台账-619家-6366F1?style=flat-square) ![Agencies](https://img.shields.io/badge/机构防坑测评-56家-EF4444?style=flat-square)
 
 > **告别过期死链与二手焦虑营销。** 本仓库由 **职引（Zhiyin）** 自动化巡检底座每日同步飞书《27 届企业资料库》，聚焦 **国内大厂 + 英美港澳新海外双申官网直投**，同步附带 **笔试测评索引** 与 **求职机构客观测评**。
 
@@ -25,9 +25,7 @@
 
 ## 🔥 今日 / 近期新开速递
 
-本次同步较上次新增 **1** 个校招企业/项目（展示前 15 条）：
-
-- **Wise**（英国 · 金融科技）— 2027 New Grad / 校招直投 | [官网直投](https://www.wise.jobs)
+- 当前数据已同步至 **2027-01-02**（每日北京时间 `06:15` 自动巡检更新）。
 
 ---
 
